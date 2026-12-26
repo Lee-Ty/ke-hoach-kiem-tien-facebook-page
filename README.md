@@ -11,7 +11,7 @@ Lịch đăng bài 25/12 đến 31/12/2026 cho hai page tiếng Anh, hướng t�
 - `lich/bai-dang.js`, `lich/bai-dang-2.js`: bài viết, prompt ảnh Muse, khung giờ và nhóm của từng page.
 - `lich/*.png`, `lich/*.mp4`: ảnh và video làm sẵn.
 - `lich/nhac.txt`: danh sách bài theo giờ. `lich/nhac-dang-bai.ics`: file nhắc giờ cho ứng dụng Lịch.
-- `cong-cu/`: các script tạo ảnh năm ẩn, danh sách nhắc và file lịch.
+- `cong-cu/`: các script tạo ảnh năm ẩn, câu đố "ai lấy", danh sách nhắc và file lịch.
 
 ## Chạy script
 
@@ -20,6 +20,7 @@ Chạy từ trong thư mục `lich`:
     node ../cong-cu/tao-danh-sach-nhac.js
     python3 ../cong-cu/tao-file-lich.py
     python3 ../cong-cu/ve-nam-an.py
+    node ../cong-cu/ve-ai-lay.js
 
 `ve-nam-an.py` cần Pillow, numpy và font Inter. `tao-file-lich.py` chỉ ghi các giờ còn ở phía trước.
 
