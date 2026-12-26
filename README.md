@@ -1,1 +1,29 @@
-# ke-hoach-kiem-tien-facebook-page
+# Kế hoạch kiếm tiền Facebook page
+
+Lịch đăng bài 25/12 đến 31/12/2026 cho hai page tiếng Anh, hướng tới người xem ở Mỹ:
+
+- **Daily Brain Math**: hoài niệm Mỹ thập niên 50 đến 80, 10 bài mỗi ngày.
+- **Your State Says**: cách nói và món ăn của từng bang, 8 bài mỗi ngày.
+
+## Trong repo có gì
+
+- `lich/index.html`: trang lịch, mở bằng trình duyệt.
+- `lich/bai-dang.js`, `lich/bai-dang-2.js`: bài viết, prompt ảnh Muse, khung giờ và nhóm của từng page.
+- `lich/*.png`, `lich/*.mp4`: ảnh và video làm sẵn.
+- `lich/nhac.txt`: danh sách bài theo giờ. `lich/nhac-dang-bai.ics`: file nhắc giờ cho ứng dụng Lịch.
+- `cong-cu/`: các script tạo ảnh năm ẩn, danh sách nhắc và file lịch.
+
+## Chạy script
+
+Chạy từ trong thư mục `lich`:
+
+    node ../cong-cu/tao-danh-sach-nhac.js
+    python3 ../cong-cu/tao-file-lich.py
+    python3 ../cong-cu/ve-nam-an.py
+
+`ve-nam-an.py` cần Pillow, numpy và font Inter. `tao-file-lich.py` chỉ ghi các giờ còn ở phía trước.
+
+## Lưu ý
+
+- Nút tải và dấu "đã đăng" dùng chung giữa các máy chỉ chạy trên bản lịch online trong Claude.
+- Chưa có trong repo: `video-1-what-did-it-cost.mp4`, `video-2-what-was-this-for.mp4`, `video-4-what-did-it-cost-2.mp4`.
