@@ -51,7 +51,7 @@ const BAI2 = [
 ],
 [ // Thứ Hai 28/12
   {"n": "Kể tên: Thị trấn hay bị đọc sai", "x": "", "c": "Spell it the way it actually sounds.", "a": "anh-bang-ke-01.png", "t": 1},
-  { n: "Thực đơn: Chili ăn với gì", x: "What goes under your chili?\n\nNumber and state.", c: "Cincinnati has been waiting for this question.", a: 'anh-menu-04-chili.png' },
+  {"n": "Danh sách: Biết bạn ở miền Nam khi", "x": "", "c": "Say your state and add one more.", "a": "anh-bang-danh-sach-01.png", "t": 1},
   {"n":"Chọn số: Món ăn kèm gà rán","x":"","c":"And what did your grandma serve with it?","g":["One side with fried chicken. Which one?",["Mac and cheese","Mashed potatoes","Coleslaw","Potato salad","Biscuits","Baked beans","Corn on the cob","Collard greens","Fried okra"],"each side dish in a small bowl on a checkered cloth"]},
   {"n":"Bốn bang: sáng thứ Hai","x":"MONDAY MORNING IN DIFFERENT STATES","c":"What does Monday look like in yours?","r":["MONDAY MORNING IN DIFFERENT STATES",[["NEW YORK","PASSES THE TAXI ON FOOT","a woman in a coat speed-walking past a line of stopped taxis"],["TEXAS","DRIVES AN HOUR, SAME CITY","the same woman in a pickup truck on an endless city highway"],["HAWAII","CHECKS THE SURF FIRST","the same woman in office clothes holding a surfboard at the beach"],["IOWA","WAVES AT EVERY TRUCK","the same woman waving happily at a farm truck on a country road"]]]},
   { n: "Đố biển số: L8 4 WRK", x: "Spotted on a Monday morning. Can you read it?\n\nWhat would yours say?", c: "Answer: Late for work.", l: 1, a: 'anh-bien-so-04-l84wrk.png' },
@@ -61,7 +61,7 @@ const BAI2 = [
 ],
 [ // Thứ Ba 29/12
   {"n": "Kể tên: Người nổi tiếng của bang", "x": "", "c": "Singers, athletes, actors, astronauts. Who is yours?", "a": "anh-bang-ke-02.png", "t": 1},
-  { n: "Thực đơn: Thịt ăn sáng", x: "You get one breakfast meat for the rest of your life. Which one?\n\nNumber and state.", c: "Scrapple people, tell everyone what it is.", a: 'anh-menu-05-meat.png' },
+  {"n": "Danh sách: Biết bạn ở Trung Tây khi", "x": "", "c": "Say your state and add one more.", "a": "anh-bang-danh-sach-02.png", "t": 1},
   {"n":"Chọn số: Casserole bỏ qua","x":"","c":"And which one would you go back for twice?","g":["Which casserole do you skip?",["Green bean","Tuna noodle","Sweet potato","Squash","Tater tot","Chicken and rice","Broccoli cheese","Hash brown","King Ranch"],"each casserole in its own baking dish with one scoop taken out, church potluck table"]},
   {"n":"Bốn bang: ngày tuyết rơi","x":"SNOW DAY IN DIFFERENT STATES","c":"Which one did we get right?","r":["SNOW DAY IN DIFFERENT STATES",[["MICHIGAN","DRIVES TO WORK","a calm man in a light jacket driving through deep snow with a coffee"],["GEORGIA","BUYS ALL THE BREAD","the same man hugging ten loaves of bread in an empty store aisle"],["FLORIDA","PHOTOGRAPHS THE FROST","the same man in shorts taking a picture of one frosty leaf"],["COLORADO","CALLS IN \"SICK\"","the same man grinning in ski goggles with a phone at his ear"]]]},
   { n: "Đố biển số: GR8 2 C U", x: "Friendliest plate on the highway. What does it say?", c: "Answer: Great to see you.", l: 1, a: 'anh-bien-so-05-gr82cu.png' },
@@ -71,7 +71,7 @@ const BAI2 = [
 ],
 [ // Thứ Tư 30/12
   {"n": "Kể tên: Quán chỉ bang bạn biết", "x": "", "c": "And what do you order there?", "a": "anh-bang-ke-03.png", "t": 1},
-  { n: "Thực đơn: Bơ đậu phộng ăn với gì", x: "What goes with the peanut butter?\n\nNumber and state.", c: "New England has strong feelings about number 3.", a: 'anh-menu-06-peanut-butter.png' },
+  {"n": "Danh sách: Biết bạn ở New England khi", "x": "", "c": "Say your state and add one more.", "a": "anh-bang-danh-sach-03.png", "t": 1},
   {"n":"Chọn số: Bánh mì kẹp gọi món nào","x":"","c":"Number and state. Defend it.","g":["Which sandwich are you ordering?",["BLT","Po'boy","Cheesesteak","Lobster roll","Reuben","Cuban","Fried bologna","Pimento cheese","Pulled pork"],"each sandwich cut in half on butcher paper on a diner counter"]},
   {"n":"Bốn bang: đi siêu thị","x":"GROCERY SHOPPING IN DIFFERENT STATES","c":"What is always in your cart?","r":["GROCERY SHOPPING IN DIFFERENT STATES",[["WISCONSIN","ONE CART, ALL CHEESE","a proud woman pushing a cart stacked high with cheese wheels"],["LOUISIANA","CRAWFISH BY THE SACK","the same woman carrying a big mesh sack of crawfish over her shoulder"],["ARIZONA","PARKS FOR THE SHADE","the same woman parked far away under one tiny tree in a huge hot parking lot"],["MAINE","MAKES EYE CONTACT WITH A LOBSTER","the same woman staring nervously at a lobster in a tank"]]]},
   { n: "Đố biển số: EZ4U2SAY", x: "This one takes a second. Can you read it out loud?", c: "Answer: Easy for you to say.", l: 1, a: 'anh-bien-so-06-ez4u2say.png' },
@@ -81,7 +81,7 @@ const BAI2 = [
 ],
 [ // Thứ Năm 31/12
   {"n": "Kể tên: Bang bạn hơn Texas ở đâu", "x": "", "c": "Texas, you may answer for yourselves.", "a": "anh-bang-ke-04.png", "t": 1},
-  { n: "Thực đơn: Đồ ăn vặt đêm giao thừa", x: "Which one disappears first at your New Year's Eve party?\n\nNumber and state.", c: "And who always brings it?", a: 'anh-menu-07-new-year.png' },
+  {"n": "Danh sách: Biết bạn ở miền Tây khi", "x": "", "c": "Say your state and add one more.", "a": "anh-bang-danh-sach-04.png", "t": 1},
   {"n":"Chọn số: Món ngày đầu năm","x":"","c":"Number, state, and who taught you that.","g":["What must be on the table on New Year's Day?",["Black-eyed peas","Collard greens","Cornbread","Pork and sauerkraut","Ham","Cabbage","Tamales","Pozole","Lentils"],"each dish in a home serving bowl on a wooden table"]},
   {"n":"Bốn bang: đêm giao thừa","x":"NEW YEAR'S EVE IN DIFFERENT STATES","c":"What happens in your state at midnight?","r":["NEW YEAR'S EVE IN DIFFERENT STATES",[["NEW YORK","STANDS IN THE COLD SINCE NOON","a bundled-up couple shivering in a huge crowd under city lights"],["FLORIDA","TOASTS IN FLIP-FLOPS","the same couple in shorts raising glasses on a beach"],["PENNSYLVANIA","GUARDS THE SAUERKRAUT","the same couple standing seriously beside a big steaming pot"],["NEVADA","FORGETS WHAT DAY IT IS","the same couple blinking at the sunrise in party hats, neon lights behind them"]]]},
   { n: "Đố biển số: B4 MIDNT", x: "Last plate of the year. Can you read it?\n\nWhat would yours say for 2027?", c: "Answer: Before midnight.", l: 1, a: 'anh-bien-so-07-b4midnt.png' },
