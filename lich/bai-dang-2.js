@@ -5,15 +5,16 @@
 const KHUNG2 = [
   { id: 0, h: '07:30', us: '7 rưỡi tối', g: ['x'] },
   { id: 5, h: '08:30', us: '8 rưỡi tối', g: [] },
-  { id: 1, h: '09:30', us: '9 rưỡi tối', g: ['j', 'p'] },
-  { id: 2, h: '18:30', us: '6 rưỡi sáng', g: ['u'] },
+  { id: 1, h: '09:30', us: '9 rưỡi tối', g: ['s', 'h'] },
+  { id: 2, h: '18:30', us: '6 rưỡi sáng', g: ['u', 'h'] },
   { id: 6, h: '19:30', us: '7 rưỡi sáng', g: [] },
-  { id: 3, h: '20:30', us: '8 rưỡi sáng', g: ['j'] },
+  { id: 3, h: '20:30', us: '8 rưỡi sáng', g: ['x', 's'] },
   { id: 7, h: '21:30', us: '9 rưỡi sáng', g: [] },
   { id: 4, h: '22:30', us: '10 rưỡi sáng', g: [] }
 ];
 const NHOM2 = {
-  j: ['The America We Remember', '1643427799249059', '850K', '10.000', 'Tên nhóm là nước Mỹ', 'Câu hỏi ngắn về món ăn, gia đình, từ ngữ. Trong nhóm có bài mang tên giống page và bài gắn nhãn AI.', 'Không công khai nội quy, xem lại sau khi vào'],
+  s: ['Signs From Our Loved Ones', '', 'Chưa rõ', 'Chưa rõ', 'Chưa rõ', 'Ảnh 9 ô món ăn. Nhóm mạnh nhất của page.', 'Chủ đề nhóm khác với page, đọc nội quy và dừng nếu bị xoá bài'],
+  h: ['Laugh Until It Hurts', '', 'Chưa rõ', 'Chưa rõ', 'Chưa rõ', 'Ảnh 9 ô, câu hỏi vui.', 'Đọc nội quy trong nhóm'],
   p: ['Southern Cooking', '2612842568992672', '1 triệu', '2.180', 'Món miền Nam nước Mỹ', 'Ảnh món ăn miền Nam kèm một câu hỏi', 'Quảng bá, bình luận thô lỗ'],
   x: ['Gen-X 65-80', '346205843066584', '42K', '280', 'California', 'Câu hỏi chữ, từ ngữ hồi nhỏ', 'Chính trị, ngôn từ thô'],
   u: ["Dull Women's Club (Original)", 'dullwomenscluboriginal', '1,6 triệu', '1.303', 'London, thành viên nhiều nước', 'Câu hỏi chữ nhẹ nhàng. Bài hỏi soda hay pop ở đây có 637 bình luận.', 'Bài trùng ý với bài đã có, họ duyệt kỹ']
@@ -52,7 +53,7 @@ const BAI2 = [
 [ // Thứ Hai 28/12
   {"n": "Kể tên: Thị trấn hay bị đọc sai", "x": "", "c": "Spell it the way it actually sounds.", "a": "anh-bang-ke-01.png", "t": 1},
   {"n": "Danh sách: Biết bạn ở miền Nam khi", "x": "", "c": "Say your state and add one more.", "a": "anh-bang-danh-sach-01.png", "t": 1},
-  {"n":"Chọn số: Món ăn kèm gà rán","x":"","c":"And what did your grandma serve with it?","g":["One side with fried chicken. Which one?",["Mac and cheese","Mashed potatoes","Coleslaw","Potato salad","Biscuits","Baked beans","Corn on the cob","Collard greens","Fried okra"],"each side dish in a small bowl on a checkered cloth"]},
+  {"n": "Chọn số: Món kèm gà rán không bao giờ ăn", "x": "", "c": "Say the number, then say your state.", "g": ["Which side would you never eat?", ["Mac and cheese", "Mashed potatoes", "Coleslaw", "Potato salad", "Turnip greens", "Baked beans", "Corn on the cob", "Pickled beets", "Fried okra"], "each side dish in a small bowl on a checkered cloth"]},
   {"n": "Thẻ chữ: Thị trấn trùng tên người", "x": "", "c": "Is there one with your name?", "a": "anh-bang-the-01.png", "t": 1},
   { n: "Đố biển số: L8 4 WRK", x: "Spotted on a Monday morning. Can you read it?\n\nWhat would yours say?", c: "Answer: Late for work.", l: 1, a: 'anh-bien-so-04-l84wrk.png' },
   { n: 'Vòi nước hay bubbler', x: 'Water fountain or bubbler?\n\nWhat state are you in?', c: 'Bubbler is a real answer in Wisconsin and Rhode Island.', a: 'anh-bang-05-bubbler.png' },
@@ -63,7 +64,7 @@ const BAI2 = [
   {"n": "Kể tên: Người nổi tiếng của bang", "x": "", "c": "Singers, athletes, actors, astronauts. Who is yours?", "a": "anh-bang-ke-02.png", "t": 1},
   {"n": "Danh sách: Biết bạn ở Trung Tây khi", "x": "", "c": "Say your state and add one more.", "a": "anh-bang-danh-sach-02.png", "t": 1},
   {"n":"Chọn số: Casserole bỏ qua","x":"","c":"And which one would you go back for twice?","g":["Which casserole do you skip?",["Green bean","Tuna noodle","Sweet potato","Squash","Tater tot","Chicken and rice","Broccoli cheese","Hash brown","King Ranch"],"each casserole in its own baking dish with one scoop taken out, church potluck table"]},
-  {"n":"Bốn bang: ngày tuyết rơi","x":"SNOW DAY IN DIFFERENT STATES","c":"Which one did we get right?","r":["SNOW DAY IN DIFFERENT STATES",[["MICHIGAN","DRIVES TO WORK","a calm man in a light jacket driving through deep snow with a coffee"],["GEORGIA","BUYS ALL THE BREAD","the same man hugging ten loaves of bread in an empty store aisle"],["FLORIDA","PHOTOGRAPHS THE FROST","the same man in shorts taking a picture of one frosty leaf"],["COLORADO","CALLS IN \"SICK\"","the same man grinning in ski goggles with a phone at his ear"]]]},
+  {"n": "Chọn số: Món vùng miền muốn thử trước", "x": "", "c": "And which one is already from your state?", "g": ["Which one would you try first?", ["Scrapple", "Crawfish boil", "Lobster roll", "Tater tot hotdish", "Green chile stew", "Deep-dish pizza", "Poke bowl", "Cheese curds", "Shrimp and grits"], "each regional American dish served simply on a wooden table"]},
   { n: "Đố biển số: GR8 2 C U", x: "Friendliest plate on the highway. What does it say?", c: "Answer: Great to see you.", l: 1, a: 'anh-bien-so-05-gr82cu.png' },
   { n: 'Video: Bạn đọc thế nào?', x: 'Say these six words out loud.\n\nWhat state gave you that accent?', c: 'Which one did somebody last correct you on?', v: 'bang-3-how-do-you-say-it.mp4' },
   {"n": "Thẻ chữ: Từ chỉ bang bạn dùng", "x": "", "c": "Guess the state under somebody else's word.", "a": "anh-bang-the-02.png", "t": 1},
@@ -83,7 +84,7 @@ const BAI2 = [
   {"n": "Kể tên: Bang bạn hơn Texas ở đâu", "x": "", "c": "Texas, you may answer for yourselves.", "a": "anh-bang-ke-04.png", "t": 1},
   {"n": "Danh sách: Biết bạn ở miền Tây khi", "x": "", "c": "Say your state and add one more.", "a": "anh-bang-danh-sach-04.png", "t": 1},
   {"n":"Chọn số: Món ngày đầu năm","x":"","c":"Number, state, and who taught you that.","g":["What must be on the table on New Year's Day?",["Black-eyed peas","Collard greens","Cornbread","Pork and sauerkraut","Ham","Cabbage","Tamales","Pozole","Lentils"],"each dish in a home serving bowl on a wooden table"]},
-  {"n":"Bốn bang: đêm giao thừa","x":"NEW YEAR'S EVE IN DIFFERENT STATES","c":"What happens in your state at midnight?","r":["NEW YEAR'S EVE IN DIFFERENT STATES",[["NEW YORK","STANDS IN THE COLD SINCE NOON","a bundled-up couple shivering in a huge crowd under city lights"],["FLORIDA","TOASTS IN FLIP-FLOPS","the same couple in shorts raising glasses on a beach"],["PENNSYLVANIA","GUARDS THE SAUERKRAUT","the same couple standing seriously beside a big steaming pot"],["NEVADA","FORGETS WHAT DAY IT IS","the same couple blinking at the sunrise in party hats, neon lights behind them"]]]},
+  {"n": "Chọn số: Đồ ăn vặt không bao giờ đụng tới", "x": "", "c": "Number and state. No judging.", "g": ["Which snack would you never touch?", ["Pickled eggs", "Pork rinds", "Sardines", "Deviled ham", "Head cheese", "Blue cheese", "Black licorice", "Boiled peanuts", "Cottage cheese"], "each snack in a small dish or plate on a party table"]},
   { n: "Đố biển số: B4 MIDNT", x: "Last plate of the year. Can you read it?\n\nWhat would yours say for 2027?", c: "Answer: Before midnight.", l: 1, a: 'anh-bien-so-07-b4midnt.png' },
   { n: 'Video: Bang nào hơn?', x: 'Texas or Tennessee? Georgia or South Carolina?\n\nSix rounds. Defend your state.', c: 'Which matchup did I get wrong?', v: 'bang-4-which-state-does-it-better.mp4' },
   {"n": "Thẻ chữ: Bang có tên hay nhất", "x": "", "c": "And which one did you misspell in school?", "a": "anh-bang-the-04.png", "t": 1},

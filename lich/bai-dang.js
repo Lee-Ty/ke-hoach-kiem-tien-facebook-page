@@ -3,17 +3,21 @@
 // Nhóm được chọn theo khung giờ trong KHUNG, nên không nhóm nào nhận quá 2 bài một ngày.
 const KHUNG = [
   { h: '07:00', us: '7 giờ tối', g: ['k'] },
-  { h: '08:00', us: '8 giờ tối', g: ['a'] },
-  { h: '09:00', us: '9 giờ tối', g: ['c', 'm'] },
-  { h: '10:00', us: '10 giờ tối', g: ['e'] },
+  { h: '08:00', us: '8 giờ tối', g: ['a', 'l'] },
+  { h: '09:00', us: '9 giờ tối', g: ['q', 'c'] },
+  { h: '10:00', us: '10 giờ tối', g: ['j', 'w'] },
   { h: '18:00', us: '6 giờ sáng', g: ['f'] },
   { h: '19:00', us: '7 giờ sáng', g: ['b'] },
-  { h: '20:00', us: '8 giờ sáng', g: ['d', 'a'] },
-  { h: '21:00', us: '9 giờ sáng', g: ['e', 'h'] },
-  { h: '22:00', us: '10 giờ sáng', g: ['c'] },
+  { h: '20:00', us: '8 giờ sáng', g: ['a', 'q'] },
+  { h: '21:00', us: '9 giờ sáng', g: ['j', 'w'] },
+  { h: '22:00', us: '10 giờ sáng', g: ['c', 'l'] },
   { h: '23:00', us: '11 giờ sáng', g: ['m'] }
 ];
 const NHOM = {
+  j: ['The America We Remember', '1643427799249059', '850K', '10.000', 'Tên nhóm là nước Mỹ', 'Ảnh tìm vật lạc thời. Nhóm mạnh nhất của page.', 'Không công khai nội quy, xem lại sau khi vào'],
+  w: ['Those Were Our Days 50s, 60s, 70s, 80s', '', 'Chưa rõ', 'Chưa rõ', 'Chưa rõ', 'Ảnh tìm vật lạc thời.', 'Đọc nội quy trong nhóm'],
+  q: ['Conversational Coffee', '', 'Chưa rõ', 'Chưa rõ', 'Chưa rõ', 'Ảnh 9 ô chọn số, thẻ chữ, kể tên.', 'Đọc nội quy trong nhóm'],
+  l: ['Laugh until you cry', '', 'Chưa rõ', 'Chưa rõ', 'Chưa rõ', 'Kể tên, câu đố vui.', 'Đọc nội quy trong nhóm'],
   k: ["Grew Up in the 70's and 80's", 'grewup', '1,3 triệu', '1.149', 'Mỹ', 'Câu hỏi chữ, chủ đề thập niên 70 và 80', 'Quảng bá, chính trị, livestream'],
   a: ['1970s Memories by DoYouRemember.com', 'DoYouRememberThe70sFanClub', '1,5 triệu', '10.000', 'Không ghi', 'Thẻ chữ, ảnh "Kể tên". Bài khác thì chỉ đăng phần chữ. Thời 1960 đến 1985.', 'Reels, ảnh AI sai chi tiết, watermark'],
   b: ['1960s Memories by DoYouRemember.com', 'DoYouRememberThe60sFanClub', '1,1 triệu', '8.832', 'Không ghi', 'Đăng riêng phần chữ, không kèm ảnh. Thời 1955 đến 1975.', 'Reels, ảnh AI sai chi tiết, watermark'],
@@ -69,7 +73,7 @@ const BAI = [
   {"n": "Thẻ chữ: Ban nhạc có tên con vật", "x": "Name a band with an animal in its name. Not the Eagles. Not the Beatles.", "c": "No Googling.", "a": "anh-the-01.png", "t": 1},
   {"n": "Bạn bao nhiêu tuổi năm 1969", "x": "How old were you in 1969? Be honest.", "c": "And where were you when they landed on the moon?", "i": ["How old were you in 1969?", "a summer evening in 1969, a family and their neighbors crowded around a wood-cabinet television with a blank glowing screen in a small living room, children cross-legged on the rug, a father pointing at the screen, windows open."]},
   {"n": "Thẻ chữ: Câu thoại, đoán phim", "x": "Quote a movie line. Don't name the movie.", "c": "Reply to somebody else's line if you know it.", "a": "anh-the-02.png", "t": 1},
-  { n: 'Video 4: Giá bao nhiêu, phần 2', x: 'A stamp in 1963. A Mustang in 1964. Three days at Woodstock.\n\nWhich price do you miss the most?', c: 'Prices: 5¢ stamp from January 1963 (USPS), about $2,368 base price for the first Mustang, $18 in advance or $24 at the gate for all three days of Woodstock.', v: 'video-4-what-did-it-cost-2.mp4' },
+  {"n": "Tìm vật lạc thời: Căng tin trường 1956", "x": "Look closely at this 1956 school cafeteria. What should not be there?\n\n(AI image, made for the game.)", "c": "Answer: the smartphone next to the lunch tray.", "s": [1956, "a crowded school cafeteria, students in cardigans, plaid shirts and saddle shoes on long benches, lunch ladies in white uniforms and hairnets behind the counter, metal trays, small glass milk bottles, a wall clock.", "a black smartphone lying on the table beside a lunch tray"]},
   {"n": "Ai lấy đĩa nhạc jukebox", "x": "Who took the jukebox record?\n\nLook at the picture twice. What gave them away?", "c": "Answer: A. White scarf, red shoes and striped sleeves. Nobody else has all three.", "l": 1, "a": "anh-ai-lay-02.png"},
   {"n": "Thẻ chữ: Món lạ trong ngăn kéo bếp", "x": "What's in your kitchen drawer that nobody under 40 could name?", "c": "And do you still use it?", "a": "anh-the-03.png", "t": 1}
 ],
@@ -77,11 +81,11 @@ const BAI = [
   {"n": "Danh sách: Câu mẹ hay nói", "x": "Things every '70s mom said.\n\nWhich one can you still hear?", "c": "And which one do you say now?", "a": "anh-danh-sach-02.png", "t": 1},
   {"n": "Thẻ chữ: Xe trùng tên địa danh", "x": "Name a car that's also a place. You can't say Malibu.", "c": "Bonus points if you owned it.", "a": "anh-the-04.png", "t": 1},
   {"n":"Chọn số: Mốt 70s từng mặc","x":"Which of these did you actually wear in the 70s?\n\nBe honest. Numbers only.","c":"Any photos that survived?","g":["Which 70s look did you wear?",["Bell-bottoms","Platform shoes","Leisure suit","Fringe vest","Tie-dye shirt","Wide collar shirt","Clogs","Poncho","Corduroy pants"],"each item laid flat or on a wooden hanger, no people, in front of 1970s wood paneling"]},
-  { n: 'Tìm vật lạc thời: quán ăn 1974', x: "One thing in this 1974 diner doesn't belong. Can you find it?\n\n(AI image, made for the game.)", c: 'Answer: the smartphone on the counter.', s: [1974, 'the counter of an American diner, a waitress pouring coffee, customers on vinyl stools, a glass pie case, chrome napkin holders, a milkshake mixer, a mechanical cash register, glass ketchup bottles.', 'a black smartphone lying on the counter beside a plate'] },
+  {"n": "Tìm vật lạc thời: Quán ăn 1957", "x": "One thing in this 1957 diner doesn't belong. Can you find it?\n\n(AI image, made for the game.)", "c": "Answer: the contactless card reader by the cash register.", "s": [1957, "the counter of an American diner, a waitress in a uniform pouring coffee, men in hats and families on round stools, a glass pie case, chrome napkin holders, a milkshake mixer, a mechanical cash register.", "a small modern contactless card payment terminal with a keypad standing next to the cash register"]},
   {"n": "Thẻ chữ: Bài hát có tên phụ nữ", "x": "Name a song with a woman's name in it. You can't say Billie Jean.", "c": "Is your name in one?", "a": "anh-the-05.png", "t": 1},
   {"n": "Bạn bao nhiêu tuổi năm 1975", "x": "How old were you in 1975? Be honest.", "c": "What were you driving, or who was driving you?", "i": ["How old were you in 1975?", "a downtown American street in 1975, teenagers in bell-bottoms and wide collars laughing beside a parked car with no badges, a yellow school bus with no words behind them, shop signs blank."]},
   {"n": "Thẻ chữ: Tả phim thật tệ, đoán phim", "x": "Describe a '70s movie badly. Let someone else guess it.", "c": "Example: A town refuses to close the beach.", "a": "anh-the-06.png", "t": 1},
-  { n: 'Video 3: Mang về một thứ', x: 'You can bring back one of these for a day.\n\nWhich one?', c: 'Drive-in movie, jukebox, phone booth or the milkman. Only one.', v: 'video-3-bring-back-one.mp4' },
+  {"n": "Tìm vật lạc thời: Chờ xe buýt trường 1961", "x": "One of these 1961 kids came from the future. Which one?\n\n(AI image, made for the game.)", "c": "Answer: the boy with the electric scooter.", "s": [1961, "a dozen schoolchildren waiting on a small-town sidewalk as a rounded school bus pulls up, girls in wool coats and knee socks, boys in caps with leather book straps, a mother waving from a porch, bare trees.", "one boy in the group is holding a modern folding electric kick scooter"]},
   {"n": "Ai lấy gấu bông", "x": "Who took the teddy bear?\n\nLook at the picture twice. What gave them away?", "c": "Answer: E. Star, gold buckle and red shoes. Yes, it was Grandma.", "l": 1, "a": "anh-ai-lay-03.png"},
   {"n": "Thẻ chữ: Mấy đứa chung một phòng", "x": "Growing up, how many kids shared one bedroom?", "c": "And who got the top bunk?", "a": "anh-the-07.png", "t": 1}
 ],
@@ -89,11 +93,11 @@ const BAI = [
   {"n": "Danh sách: Lớn lên thập niên 60", "x": "You grew up in the '60s if...\n\nHow many can you check off?", "c": "What should be number ten?", "a": "anh-danh-sach-03.png", "t": 1},
   {"n": "Kể tên: Chó trên TV", "x": "Name a TV dog not named Lassie or Scooby-Doo.", "c": "Cartoons count too.", "a": "anh-ke-ten-04.png", "t": 1},
   {"n":"Chọn số: Kẹo mua đầu tiên","x":"You have one quarter and one choice. Which number?","c":"What did a quarter really get you back then?","g":["Which candy would you buy first?",["Licorice whips","Rock candy","Jawbreakers","Saltwater taffy","Root beer barrels","Candy necklace","Butterscotch","Wax bottles","Caramels"],"each candy unwrapped or in plain wax paper in a glass jar or bowl on an old corner store counter"]},
-  { n: 'Tìm vật lạc thời: Phòng khách 1972', x: "It's family night in 1972, but something is off. What is it?\n\n(AI image, made for the game.)", c: 'Answer: the wireless game controller on the coffee table.', s: [1972, 'a family of five watching a wood-cabinet television in a wood-paneled living room, shag carpet, a macrame plant hanger, a bowl of popcorn, a rotary phone and a stack of records.', 'a modern black wireless video game controller lying on the coffee table'] },
+  {"n": "Tìm vật lạc thời: Phòng khách 1955", "x": "It's family night in 1955, but something is off. What is it?\n\n(AI image, made for the game.)", "c": "Answer: the smart speaker on the shelf.", "s": [1955, "a family of five gathered around a small wood-cabinet television with a blank glowing screen, a father in a cardigan, a mother in a day dress, children on a braided rug, a floor lamp, a radio, framed photos, a rotary phone.", "a modern cylindrical smart speaker with a glowing ring of light on the bookshelf among the framed photos"]},
   {"n": "Thẻ chữ: Bộ đôi nổi tiếng", "x": "Name a famous duo. You can't say Sonny and Cher.", "c": "Cartoons, TV and music all count.", "a": "anh-the-08.png", "t": 1},
   {"n": "Bạn bao nhiêu tuổi năm 1964", "x": "How old were you in 1964? Be honest.", "c": "And what was playing on the radio?", "i": ["How old were you in 1964?", "a school hallway dance in 1964, students in neat dresses, cardigans and skinny ties dancing near a record player, crepe paper streamers, a teacher watching with folded arms."]},
   {"n": "Thẻ chữ: Nhân vật TV, đoán phim", "x": "Name a TV character but not the show. Let someone else guess it.", "c": "The harder, the better.", "a": "anh-the-09.png", "t": 1},
-  { n: 'Video 7: Chọn một phe, phần 2', x: 'Records or 8-tracks? Crunchy or creamy?\n\nWhich one was hardest?', c: 'Six rounds. Station wagon or convertible is a real test.', v: 'video-7-pick-a-side-2.mp4' },
+  {"n": "Tìm vật lạc thời: Thư viện trường 1959", "x": "Quiet, please. What doesn't belong in this 1959 school library?\n\n(AI image, made for the game.)", "c": "Answer: the open laptop on the reading table.", "s": [1959, "a high school library with tall wooden shelves and card catalog drawers, students in sweaters and neat haircuts reading at long tables, a librarian with glasses at her desk with a date stamp, green-shaded lamps.", "one student has a thin modern laptop computer open on the table"]},
   {"n": "Ai lấy hũ bánh quy", "x": "Who took the cookie jar?\n\nLook at the picture twice. What gave them away?", "c": "Answer: B. White scarf, gold buckle and a patch on the knee. Nobody else has all three.", "l": 1, "a": "anh-ai-lay-04.png"},
   {"n": "Thẻ chữ: Bà gọi ghế sofa là gì", "x": "What did your grandma call the couch?", "c": "Davenport, divan, chesterfield, settee?", "a": "anh-the-10.png", "t": 1}
 ],
@@ -101,11 +105,11 @@ const BAI = [
   {"n": "Danh sách: Hồi đó không cần gì", "x": "Things we lived without in the '70s.\n\nWhich one would you give up today?", "c": "And which one would you never give up?", "a": "anh-danh-sach-04.png", "t": 1},
   {"n": "Kể tên: Miss nổi tiếng", "x": "Name a famous Miss not named Miss Piggy or Miss America.", "c": "Teachers from TV shows count.", "a": "anh-ke-ten-05.png", "t": 1},
   {"n":"Chọn số: Âm thanh nhớ nhất","x":"Which sound would you give anything to hear again?","c":"Number, and where you heard it.","g":["Which sound do you miss most?",["Rotary dial","Typewriter keys","Ice cream truck","Screen door","School bell","Record crackle","Cash register","Percolator","Train whistle"],"each picture showing the vintage object that makes the sound, 1950s and 1960s, warm light"]},
-  { n: 'Tìm vật lạc thời: giao thừa 1969', x: "One thing at this 1969 New Year's party doesn't belong. What is it?\n\n(AI image, made for the game.)", c: 'Answer: the tablet leaning on the record player.', s: [1969, "a New Year's Eve house party, couples in party hats, noisemakers, a punch bowl, a console stereo with a record player, streamers, a wall clock near midnight.", 'a thin black tablet computer leaning against the record player'] },
+  {"n": "Tìm vật lạc thời: Giao thừa 1962", "x": "One thing at this 1962 New Year's party doesn't belong. What is it?\n\n(AI image, made for the game.)", "c": "Answer: the tablet leaning on the record player.", "s": [1962, "a New Year's Eve house party, couples in party hats, men in narrow ties, women in cocktail dresses, noisemakers, a punch bowl, a console record player, streamers, a wall clock near midnight.", "a thin black tablet computer leaning against the record player"]},
   {"n": "Thẻ chữ: Kẹo trùng tên thứ khác", "x": "Name a candy that's also something else. You can't say Milky Way.", "c": "No Googling.", "a": "anh-the-11.png", "t": 1},
   {"n": "Bạn bao nhiêu tuổi đêm 1979 sang 1980", "x": "How old were you the night 1979 turned into 1980? Be honest.", "c": "And where were you at midnight?", "i": ["How old were you when 1980 began?", "a crowded living room party at midnight on New Year's Eve 1979, friends in party hats and wide-collar shirts hugging and cheering, confetti in the air, a console stereo, warm lamplight."]},
   {"n": "Thẻ chữ: Cho một năm, đáp một bài hát", "x": "Give us a year. Someone else replies with a song from it.", "c": "Start with the year you graduated.", "a": "anh-the-12.png", "t": 1},
-  { n: 'Video 6: Mang về một thứ, phần 2', x: 'One of these comes back for the new year.\n\nWhich one do you pick?', c: 'Rabbit-ear TV, record player, wall phone or the ice cream truck.', v: 'video-6-bring-back-one-2.mp4' },
+  {"n": "Tìm vật lạc thời: Thi đánh vần 1953", "x": "Everyone at this 1953 spelling bee is dressed right. So what's wrong with the picture?\n\n(AI image, made for the game.)", "c": "Answer: the flat-screen television on the wall.", "s": [1953, "a school auditorium during a spelling bee, a nervous girl in a plaid dress at a microphone on a wooden stage, other students in a row of chairs, a teacher holding cards, parents in hats in the audience, velvet curtains.", "a large modern flat-screen television mounted on the wall beside the stage, its screen dark"]},
   {"n": "Ai làm đồng hồ dừng lúc nửa đêm", "x": "Who stopped the clock at midnight?\n\nLook at the picture twice. What gave them away?", "c": "Answer: C. Striped sleeves, a star and a gold buckle. Nobody else has all three.", "l": 1, "a": "anh-ai-lay-05.png"},
   {"n": "Thẻ chữ: Ai là Nữ hoàng nhạc rock", "x": "If Elvis was the King of Rock, who was the Queen?", "c": "One name only.", "a": "anh-the-13.png", "t": 1}
 ]
