@@ -3,87 +3,8 @@ VERSION:2.0
 PRODID:-//lich dang bai//VI
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:dang-27-07@lich-dang-bai
-DTSTAMP:20261226T172048Z
-DTSTART:20261226T235000Z
-DTEND:20261227T000000Z
-SUMMARY:Đăng bài 07:00 Daily Brain Math: Quán ăn nhanh đã đóng c
- ửa (ảnh Muse). 07:30 Your State Says: Con bọ phát sáng mùa hè 
- (ảnh Muse)
-DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
- n
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sắp đến giờ đăng bài
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dang-27-08@lich-dang-bai
-DTSTAMP:20261226T172048Z
-DTSTART:20261227T005000Z
-DTEND:20261227T010000Z
-SUMMARY:Đăng bài 08:00 Daily Brain Math: Đĩa nhạc nghe đến mòn
-  (ảnh Muse). 08:30 Your State Says: Thực đơn: Khoai tây chiên ch
- ấm gì (ảnh có sẵn)
-DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
- n
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sắp đến giờ đăng bài
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dang-27-09@lich-dang-bai
-DTSTAMP:20261226T172048Z
-DTSTART:20261227T015000Z
-DTEND:20261227T020000Z
-SUMMARY:Đăng bài 09:00 Daily Brain Math: Chọn số: Món tối ghét
-  nhất (ảnh Muse). 09:30 Your State Says: Chọn số: Món miền Na
- m không ăn nổi (ảnh Muse)
-DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
- n
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sắp đến giờ đăng bài
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dang-27-10@lich-dang-bai
-DTSTAMP:20261226T172048Z
-DTSTART:20261227T025000Z
-DTEND:20261227T030000Z
-SUMMARY:Đăng bài 10:00 Daily Brain Math: Tìm vật lạc thời: căn
-  bếp 1965 (ảnh Muse)
-DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
- n
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sắp đến giờ đăng bài
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dang-27-18@lich-dang-bai
-DTSTAMP:20261226T172048Z
-DTSTART:20261227T105000Z
-DTEND:20261227T110000Z
-SUMMARY:Đăng bài 18:00 Daily Brain Math: Xưa và nay: Xe chở cả n
- hà (ảnh Muse). 18:30 Your State Says: Bốn bang: chỉ đường (
- ảnh Muse)
-DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
- n
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sắp đến giờ đăng bài
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:dang-27-19@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261227T115000Z
 DTEND:20261227T120000Z
 SUMMARY:Đăng bài 19:00 Daily Brain Math: Bộ đồ Chủ nhật khó 
@@ -99,7 +20,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-27-20@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261227T125000Z
 DTEND:20261227T130000Z
 SUMMARY:Đăng bài 20:00 Daily Brain Math: Chọn số: Đồ chơi gi
@@ -115,12 +36,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-27-21@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261227T135000Z
 DTEND:20261227T140000Z
-SUMMARY:Đăng bài 21:00 Daily Brain Math: Video 5: Chọn một phe (vi
- deo có sẵn). 21:30 Your State Says: Hai bang: tuyết rơi (ảnh Mus
- e)
+SUMMARY:Đăng bài 21:00 Daily Brain Math: Kể tên: Doctor nổi tiế
+ ng (ảnh có sẵn). 21:30 Your State Says: Hai bang: tuyết rơi (ả
+ nh Muse)
 DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
  n
 BEGIN:VALARM
@@ -131,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-27-22@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261227T145000Z
 DTEND:20261227T150000Z
 SUMMARY:Đăng bài 22:00 Daily Brain Math: Ai lấy chiếc bánh cuối
@@ -147,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-27-23@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261227T155000Z
 DTEND:20261227T160000Z
 SUMMARY:Đăng bài 23:00 Daily Brain Math: Năm nào đang ẩn trong h
@@ -162,12 +83,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-28-07@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261227T235000Z
 DTEND:20261228T000000Z
 SUMMARY:Đăng bài 07:00 Daily Brain Math: Chương trình TV cả nhà 
- cùng xem (ảnh Muse). 07:30 Your State Says: Xe đẩy ở siêu thị
-  (ảnh Muse)
+ cùng xem (ảnh Muse). 07:30 Your State Says: Kể tên: Thị trấn h
+ ay bị đọc sai (ảnh có sẵn)
 DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
  n
 BEGIN:VALARM
@@ -178,12 +99,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-28-08@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261228T005000Z
 DTEND:20261228T010000Z
-SUMMARY:Đăng bài 08:00 Daily Brain Math: Mốt thập niên 70 không 
- mặc lại (ảnh Muse). 08:30 Your State Says: Thực đơn: Chili ăn
-  với gì (ảnh có sẵn)
+SUMMARY:Đăng bài 08:00 Daily Brain Math: Kể tên: Johnny nổi tiế
+ ng (ảnh có sẵn). 08:30 Your State Says: Thực đơn: Chili ăn v
+ ới gì (ảnh có sẵn)
 DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
  n
 BEGIN:VALARM
@@ -194,7 +115,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-28-09@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261228T015000Z
 DTEND:20261228T020000Z
 SUMMARY:Đăng bài 09:00 Daily Brain Math: Chọn số: Món tráng mi
@@ -210,7 +131,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-28-10@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261228T025000Z
 DTEND:20261228T030000Z
 SUMMARY:Đăng bài 10:00 Daily Brain Math: Tìm vật lạc thời: Ti
@@ -225,7 +146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-28-18@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261228T105000Z
 DTEND:20261228T110000Z
 SUMMARY:Đăng bài 18:00 Daily Brain Math: Xưa và nay: Uống nước 
@@ -241,12 +162,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-28-19@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261228T115000Z
 DTEND:20261228T120000Z
-SUMMARY:Đăng bài 19:00 Daily Brain Math: Giá bữa trưa ở trườn
- g (ảnh Muse). 19:30 Your State Says: Đố biển số: L8 4 WRK (ản
- h có sẵn)
+SUMMARY:Đăng bài 19:00 Daily Brain Math: Bạn bao nhiêu tuổi năm 
+ 1969 (ảnh Muse). 19:30 Your State Says: Đố biển số: L8 4 WRK (
+ ảnh có sẵn)
 DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
  n
 BEGIN:VALARM
@@ -257,7 +178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-28-20@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261228T125000Z
 DTEND:20261228T130000Z
 SUMMARY:Đăng bài 20:00 Daily Brain Math: Chọn số: Món nào nhà v
@@ -273,7 +194,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-28-21@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261228T135000Z
 DTEND:20261228T140000Z
 SUMMARY:Đăng bài 21:00 Daily Brain Math: Video 4: Giá bao nhiêu\, ph
@@ -289,7 +210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-28-22@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261228T145000Z
 DTEND:20261228T150000Z
 SUMMARY:Đăng bài 22:00 Daily Brain Math: Ai lấy đĩa nhạc jukebox
@@ -305,7 +226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-28-23@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261228T155000Z
 DTEND:20261228T160000Z
 SUMMARY:Đăng bài 23:00 Daily Brain Math: Năm nào đang ẩn trong h
@@ -320,12 +241,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-29-07@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261228T235000Z
 DTEND:20261229T000000Z
 SUMMARY:Đăng bài 07:00 Daily Brain Math: Đồ trong bếp thập niê
- n 70 (ảnh Muse). 07:30 Your State Says: Đọc chữ pecan thế nào 
- (ảnh Muse)
+ n 70 (ảnh Muse). 07:30 Your State Says: Kể tên: Người nổi ti
+ ếng của bang (ảnh có sẵn)
 DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
  n
 BEGIN:VALARM
@@ -336,12 +257,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-29-08@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261229T005000Z
 DTEND:20261229T010000Z
-SUMMARY:Đăng bài 08:00 Daily Brain Math: Buổi hoà nhạc muốn xem
-  lại (ảnh Muse). 08:30 Your State Says: Thực đơn: Thịt ăn sá
- ng (ảnh có sẵn)
+SUMMARY:Đăng bài 08:00 Daily Brain Math: Kể tên: Captain nổi ti
+ ếng (ảnh có sẵn). 08:30 Your State Says: Thực đơn: Thịt ăn
+  sáng (ảnh có sẵn)
 DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
  n
 BEGIN:VALARM
@@ -352,7 +273,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-29-09@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261229T015000Z
 DTEND:20261229T020000Z
 SUMMARY:Đăng bài 09:00 Daily Brain Math: Chọn số: Mốt 70s từng
@@ -368,7 +289,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-29-10@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261229T025000Z
 DTEND:20261229T030000Z
 SUMMARY:Đăng bài 10:00 Daily Brain Math: Tìm vật lạc thời: quá
@@ -383,7 +304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-29-18@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261229T105000Z
 DTEND:20261229T110000Z
 SUMMARY:Đăng bài 18:00 Daily Brain Math: Xưa và nay: Gọi điện t
@@ -399,11 +320,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-29-19@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261229T115000Z
 DTEND:20261229T120000Z
-SUMMARY:Đăng bài 19:00 Daily Brain Math: Bài hát trên radio bán d
- ẫn (ảnh Muse). 19:30 Your State Says: Đố biển số: GR8 2 C U (
+SUMMARY:Đăng bài 19:00 Daily Brain Math: Bạn bao nhiêu tuổi năm 
+ 1975 (ảnh Muse). 19:30 Your State Says: Đố biển số: GR8 2 C U (
  ảnh có sẵn)
 DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
  n
@@ -415,7 +336,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-29-20@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261229T125000Z
 DTEND:20261229T130000Z
 SUMMARY:Đăng bài 20:00 Daily Brain Math: Chọn số: Việc nhà ghé
@@ -431,7 +352,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-29-21@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261229T135000Z
 DTEND:20261229T140000Z
 SUMMARY:Đăng bài 21:00 Daily Brain Math: Video 3: Mang về một th
@@ -447,7 +368,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-29-22@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261229T145000Z
 DTEND:20261229T150000Z
 SUMMARY:Đăng bài 22:00 Daily Brain Math: Ai lấy gấu bông (ảnh c
@@ -462,7 +383,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-29-23@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261229T155000Z
 DTEND:20261229T160000Z
 SUMMARY:Đăng bài 23:00 Daily Brain Math: Năm nào đang ẩn trong h
@@ -477,12 +398,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-30-07@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261229T235000Z
 DTEND:20261230T000000Z
 SUMMARY:Đăng bài 07:00 Daily Brain Math: Cửa hàng muốn dạo lạ
- i một lần (ảnh Muse). 07:30 Your State Says: Dải cỏ cạnh v
- ỉa hè (ảnh Muse)
+ i một lần (ảnh Muse). 07:30 Your State Says: Kể tên: Quán ch
+ ỉ bang bạn biết (ảnh có sẵn)
 DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
  n
 BEGIN:VALARM
@@ -493,12 +414,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-30-08@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261230T005000Z
 DTEND:20261230T010000Z
-SUMMARY:Đăng bài 08:00 Daily Brain Math: Lỗi hồi nhỏ giờ thấ
- y buồn cười (ảnh Muse). 08:30 Your State Says: Thực đơn: Bơ 
- đậu phộng ăn với gì (ảnh có sẵn)
+SUMMARY:Đăng bài 08:00 Daily Brain Math: Kể tên: Chó trên TV (ả
+ nh có sẵn). 08:30 Your State Says: Thực đơn: Bơ đậu phộng 
+ ăn với gì (ảnh có sẵn)
 DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
  n
 BEGIN:VALARM
@@ -509,7 +430,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-30-09@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261230T015000Z
 DTEND:20261230T020000Z
 SUMMARY:Đăng bài 09:00 Daily Brain Math: Chọn số: Kẹo mua đầu
@@ -525,7 +446,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-30-10@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261230T025000Z
 DTEND:20261230T030000Z
 SUMMARY:Đăng bài 10:00 Daily Brain Math: Tìm vật lạc thời: Phò
@@ -540,7 +461,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-30-18@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261230T105000Z
 DTEND:20261230T110000Z
 SUMMARY:Đăng bài 18:00 Daily Brain Math: Xưa và nay: Trầy đầu g
@@ -556,12 +477,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-30-19@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261230T115000Z
 DTEND:20261230T120000Z
-SUMMARY:Đăng bài 19:00 Daily Brain Math: Tiền tiêu vặt mua gì (
- ảnh Muse). 19:30 Your State Says: Đố biển số: EZ4U2SAY (ảnh c
- ó sẵn)
+SUMMARY:Đăng bài 19:00 Daily Brain Math: Bạn bao nhiêu tuổi năm 
+ 1964 (ảnh Muse). 19:30 Your State Says: Đố biển số: EZ4U2SAY (
+ ảnh có sẵn)
 DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
  n
 BEGIN:VALARM
@@ -572,7 +493,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-30-20@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261230T125000Z
 DTEND:20261230T130000Z
 SUMMARY:Đăng bài 20:00 Daily Brain Math: Chọn số: Lái chiếc nà
@@ -588,7 +509,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-30-21@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261230T135000Z
 DTEND:20261230T140000Z
 SUMMARY:Đăng bài 21:00 Daily Brain Math: Video 7: Chọn một phe\, p
@@ -604,7 +525,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-30-22@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261230T145000Z
 DTEND:20261230T150000Z
 SUMMARY:Đăng bài 22:00 Daily Brain Math: Ai lấy hũ bánh quy (ảnh
@@ -620,7 +541,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-30-23@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261230T155000Z
 DTEND:20261230T160000Z
 SUMMARY:Đăng bài 23:00 Daily Brain Math: Năm nào đang ẩn trong h
@@ -635,12 +556,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-31-07@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261230T235000Z
 DTEND:20261231T000000Z
 SUMMARY:Đăng bài 07:00 Daily Brain Math: Mang gì từ 70\, 80 vào n
- ăm mới (ảnh Muse). 07:30 Your State Says: Muốn chuyển đến ba
- ng nào (ảnh Muse)
+ ăm mới (ảnh Muse). 07:30 Your State Says: Kể tên: Bang bạn hơ
+ n Texas ở đâu (ảnh có sẵn)
 DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
  n
 BEGIN:VALARM
@@ -651,12 +572,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-31-08@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261231T005000Z
 DTEND:20261231T010000Z
-SUMMARY:Đăng bài 08:00 Daily Brain Math: Quay lại năm nào trong m
- ột ngày (ảnh Muse). 08:30 Your State Says: Thực đơn: Đồ ăn 
- vặt đêm giao thừa (ảnh có sẵn)
+SUMMARY:Đăng bài 08:00 Daily Brain Math: Kể tên: Miss nổi tiếng
+  (ảnh có sẵn). 08:30 Your State Says: Thực đơn: Đồ ăn vặt
+  đêm giao thừa (ảnh có sẵn)
 DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
  n
 BEGIN:VALARM
@@ -667,7 +588,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-31-09@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261231T015000Z
 DTEND:20261231T020000Z
 SUMMARY:Đăng bài 09:00 Daily Brain Math: Chọn số: Âm thanh nhớ 
@@ -683,7 +604,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-31-10@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261231T025000Z
 DTEND:20261231T030000Z
 SUMMARY:Đăng bài 10:00 Daily Brain Math: Tìm vật lạc thời: giao
@@ -698,7 +619,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-31-18@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261231T105000Z
 DTEND:20261231T110000Z
 SUMMARY:Đăng bài 18:00 Daily Brain Math: Xưa và nay: Chụp ảnh gi
@@ -714,12 +635,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-31-19@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261231T115000Z
 DTEND:20261231T120000Z
-SUMMARY:Đăng bài 19:00 Daily Brain Math: Đêm giao thừa xem ai trê
- n TV (ảnh Muse). 19:30 Your State Says: Đố biển số: B4 MIDNT (
- ảnh có sẵn)
+SUMMARY:Đăng bài 19:00 Daily Brain Math: Bạn bao nhiêu tuổi đêm
+  1979 sang 1980 (ảnh Muse). 19:30 Your State Says: Đố biển số: 
+ B4 MIDNT (ảnh có sẵn)
 DESCRIPTION:Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9
  n
 BEGIN:VALARM
@@ -730,7 +651,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-31-20@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261231T125000Z
 DTEND:20261231T130000Z
 SUMMARY:Đăng bài 20:00 Daily Brain Math: Chọn số: Đón năm mới
@@ -746,7 +667,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-31-21@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261231T135000Z
 DTEND:20261231T140000Z
 SUMMARY:Đăng bài 21:00 Daily Brain Math: Video 6: Mang về một th
@@ -762,7 +683,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-31-22@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261231T145000Z
 DTEND:20261231T150000Z
 SUMMARY:Đăng bài 22:00 Daily Brain Math: Ai làm đồng hồ dừng l
@@ -778,7 +699,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dang-31-23@lich-dang-bai
-DTSTAMP:20261226T172048Z
+DTSTAMP:20261227T113926Z
 DTSTART:20261231T155000Z
 DTEND:20261231T160000Z
 SUMMARY:Đăng bài 23:00 Daily Brain Math: Thập niên tuyệt nhất 
