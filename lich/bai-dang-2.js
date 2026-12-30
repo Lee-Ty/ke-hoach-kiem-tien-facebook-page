@@ -1,16 +1,11 @@
-// Page 2: "Bang bạn gọi là gì, ăn thế nào?" 56 bài, 7 ngày x 8 khung giờ (phút 30, xen giữa page 1).
-// n = tên tiếng Việt, x = bài viết, c = bình luận đầu tiên, v = video có sẵn, a = ảnh có sẵn, i = [dòng chữ, cảnh] cho Muse.
-// q = [câu hỏi in trên ảnh, dòng cuối ảnh], không có dòng cuối thì dùng "What state are you in?". Bài ảnh không cần caption, x chỉ dùng cho video.
-// id giữ cố định để dấu đã đăng không bị lệch khi thêm khung giờ
+// Lịch 31/12/2026 đến 6/1/2027. Mọi bài là ảnh và đều đăng chéo vào nhóm, mỗi nhóm tối đa 2 bài một ngày.
+// n = tên tiếng Việt, x = bài viết, c = bình luận đầu tiên, a = ảnh có sẵn, g = ảnh 9 ô, s = tìm vật lạc thời, o = câu đố ai lấy
 const KHUNG2 = [
-  { id: 0, h: '07:30', us: '7 rưỡi tối', g: ['x'] },
-  { id: 5, h: '08:30', us: '8 rưỡi tối', g: [] },
-  { id: 1, h: '09:30', us: '9 rưỡi tối', g: ['s', 'h'] },
-  { id: 2, h: '18:30', us: '6 rưỡi sáng', g: ['u', 'h'] },
-  { id: 6, h: '19:30', us: '7 rưỡi sáng', g: [] },
-  { id: 3, h: '20:30', us: '8 rưỡi sáng', g: ['x', 's'] },
-  { id: 7, h: '21:30', us: '9 rưỡi sáng', g: [] },
-  { id: 4, h: '22:30', us: '10 rưỡi sáng', g: [] }
+  { h: '07:30', us: '7 rưỡi tối', g: ["x", "p"] },
+  { h: '08:30', us: '8 rưỡi tối', g: ["h", "u"] },
+  { h: '09:30', us: '9 rưỡi tối', g: ["s", "h"] },
+  { h: '19:30', us: '7 rưỡi sáng', g: ["x"] },
+  { h: '21:30', us: '9 rưỡi sáng', g: ["s", "p"] }
 ];
 const NHOM2 = {
   s: ['Signs From Our Loved Ones', '', 'Chưa rõ', 'Chưa rõ', 'Chưa rõ', 'Ảnh 9 ô món ăn. Nhóm mạnh nhất của page.', 'Chủ đề nhóm khác với page, đọc nội quy và dừng nếu bị xoá bài'],
@@ -20,74 +15,53 @@ const NHOM2 = {
   u: ["Dull Women's Club (Original)", 'dullwomenscluboriginal', '1,6 triệu', '1.303', 'London, thành viên nhiều nước', 'Câu hỏi chữ nhẹ nhàng. Bài hỏi soda hay pop ở đây có 637 bình luận.', 'Bài trùng ý với bài đã có, họ duyệt kỹ']
 };
 const BAI2 = [
-[ // Thứ Sáu 25/12
-  { n: 'Bữa lớn gọi là gì', x: 'What do you call the big meal on Christmas Day: dinner or supper?\n\nAnd what state are you in?', c: 'Dinner at noon and supper at night, or the other way around?', i: ['Dinner or supper?', 'a big family Christmas table at midday with a baked ham, dinner rolls, casseroles and a gravy boat, holiday candles, empty chairs.'] },
-  { n: "Thực đơn: Bánh nướng Giáng sinh", x: "Which pie goes first at your house on Christmas?\n\nGive me the number and your state.", c: "Pecan people, how do you say it out loud?", a: 'anh-menu-01-pie.png' },
-  { n: 'Dressing hay stuffing', x: 'Dressing or stuffing?\n\nAnd what state are you in?', c: 'And does it go inside the bird or in its own pan?', i: ['Dressing or stuffing?', 'a cast iron skillet of golden cornbread dressing with sage and celery, a serving spoon taking the first scoop, a roast turkey blurred behind, a wooden holiday table.'] },
-  { q: ["What's breakfast on Christmas morning?"], n: 'Bữa sáng ngày Giáng sinh', x: 'What does your family eat for breakfast on Christmas morning?', c: 'Cinnamon rolls, biscuits and gravy, tamales, leftover pie? Add your state.', i: ['Christmas breakfast?', 'a kitchen table on Christmas morning with a pan of iced cinnamon rolls, biscuits and gravy, a plate of tamales, coffee mugs, tree lights glowing behind.'] },
-  { n: "Đố biển số: BN GOOD", x: "Can you read this Christmas plate?\n\nAnd what would yours say?", c: "Answer: Been good?", l: 1, a: 'anh-bien-so-01-bngood.png' },
-  { n: 'Video: Bạn gọi là gì?', x: 'Soda or pop? Sub or hoagie?\n\nTell me your state and I bet your neighbors disagree.', c: 'Which one of the six gets you the strangest looks when you travel?', v: 'bang-1-what-do-you-call-it.mp4' },
-  { q: ["When do you put on a coat?"], n: "Hai bang: 40 độ F", x: "At what temperature do you put on a coat?\n\nAnd what state are you in?", c: "Shorts in January also counts as an answer.", w: ["FLORIDA, 40 DEGREES", "a man wrapped in a parka, two scarves and mittens, shivering beside a palm tree", "MINNESOTA, 40 DEGREES", "a cheerful man in shorts and a T-shirt grilling burgers beside a pile of melting snow"] },
-  { n: 'Ham hay gà tây', x: 'Ham or turkey on the Christmas table?\n\nWhat state are you in?', c: 'Or is it something else at your house?', a: 'anh-bang-01-christmas-meat.png' }
-],
-[ // Thứ Bảy 26/12
-  { q: ["Soda, pop or Coke?"], n: 'Soda, pop hay Coke', x: 'What do you call it where you live: soda, pop or Coke?\n\nSay your state too.', c: 'This one splits the whole map.', i: ['What do you call this?', 'three ice-cold glasses of dark fizzy drink with ice and plain unlabeled glass bottles on a diner counter, bubbles and condensation.'] },
-  { n: "Thực đơn: Sốt barbecue", x: "Which sauce belongs on barbecue where you live?\n\nNumber and state.", c: "Number 4 is an Alabama thing. Speak up.", a: 'anh-menu-02-sauce.png' },
-  { q: ["Cornbread: sugar or no sugar?"], n: 'Bánh ngô có đường không', x: 'Cornbread: sugar or no sugar?\n\nAnd what state are you in?', c: 'Careful. Families have stopped speaking over this one.', i: ['Sugar or no sugar?', 'a cast iron skillet of golden cornbread on a checkered cloth, one wedge pulled out, butter melting on top, a small bowl of sugar and a jar of honey beside it.'] },
-  { q: ["Garage sale, yard sale or tag sale?"], n: 'Bán đồ cũ trước nhà', x: "What do you call a sale in someone's driveway: garage sale, yard sale, tag sale or rummage sale?", c: 'Add your state. Tag sale people, please explain yourselves.', i: ['What do you call this sale?', 'a sunny suburban driveway with folding tables of old lamps, toys, books and dishes, a rack of clothes, a blank cardboard sign.', 1] },
-  { n: "Đố biển số: H8 SNOW", x: "Can you read this one?\n\nWhat would your plate say about your weather?", c: "Answer: Hate snow.", l: 1, a: 'anh-bien-so-02-h8snow.png' },
-  { n: 'Sneakers hay tennis shoes', x: 'Sneakers or tennis shoes?\n\nWhat state are you in?', c: 'Even if you have never played tennis in them.', a: 'anh-bang-02-sneakers.png' },
-  { n: "Video: Đọc biển số xe", x: "Five plates. Could you read all of them?\n\nWhat would yours say?", c: "The last one is the hardest. Say it out loud.", v: 'bang-5-read-this-plate.mp4' },
-  { n: 'Chili có đậu không', x: 'Chili: beans or no beans?\n\nWhat state are you in?', c: 'Texas, we already know.', a: 'anh-bang-03-chili.png' }
-],
-[ // Chủ nhật 27/12
-  { q: ["What do you call this bug?","Where did you grow up?"], n: 'Con bọ phát sáng mùa hè', x: 'What do you call the little bug that lights up in summer?\n\nAnd where did you grow up?', c: 'Firefly, lightning bug, or something else?', i: ['What do you call this bug?', 'a summer field at dusk filled with tiny glowing yellow lights of fireflies, one firefly in sharp focus on a blade of grass, a farmhouse in the distance.', 1] },
-  { n: "Thực đơn: Khoai tây chiên chấm gì", x: "What do you dip your fries in?\n\nNumber and state.", c: "Utah, please explain number 4 to everyone else.", a: 'anh-menu-03-fries.png' },
-  {"n":"Chọn số: Món miền Nam không ăn nổi","x":"","c":"Say the number, then say where you grew up.","g":["Which one would you never eat?",["Grits","Fried okra","Collard greens","Chitlins","Boiled peanuts","Livermush","Pickled pigs feet","Fried green tomatoes","Catfish"],"each food served simply on a rustic Southern table"]},
-  {"n":"Bốn bang: chỉ đường","x":"ASKING FOR DIRECTIONS IN DIFFERENT STATES","c":"How do people give directions in yours?","r":["ASKING FOR DIRECTIONS IN DIFFERENT STATES",[["MASSACHUSETTS","TURN WHERE THE STORE USED TO BE","an old man pointing at an empty lot, a confused driver"],["VERMONT","PAST THE THIRD RED BARN","the same old man pointing down a country road lined with red barns"],["CALIFORNIA","ANSWERS IN FREEWAY NUMBERS","the same old man in sunglasses drawing a tangle of roads in the air"],["TEXAS","JUST FOUR HOURS THAT WAY","the same old man in a cowboy hat pointing at an endless flat horizon"]]]},
-  { n: "Đố biển số: BLS UR HT", x: "If you're from the South, you got this in one second. What does it say?", c: "Answer: Bless your heart.", l: 1, a: 'anh-bien-so-03-blsurht.png' },
-  { n: 'Video: Bạn ăn thế nào?', x: 'Sugar in cornbread? Beans in chili?\n\nSix plates. Pick your lane.', c: 'Which one is not up for discussion in your state?', v: 'bang-2-how-do-you-eat-it.mp4' },
-  { q: ["How much snow closes school?"], n: "Hai bang: tuyết rơi", x: "How much snow does it take to close school where you live?", c: "One inch, one foot, or just the word \"flurries\"?", w: ["GEORGIA, ONE INCH OF SNOW", "frantic shoppers racing carts past empty bread and milk shelves in a grocery store", "MAINE, ONE FOOT OF SNOW", "a calm child with a backpack waiting at a school bus stop in deep snow, waving"] },
-  { n: 'Trà đá ngọt hay không', x: 'Iced tea: sweet or unsweet?\n\nWhat state are you in?', c: 'How far north do you have to drive before nobody has sweet tea?', a: 'anh-bang-04-iced-tea.png' }
-],
-[ // Thứ Hai 28/12
-  {"n": "Kể tên: Thị trấn hay bị đọc sai", "x": "", "c": "Spell it the way it actually sounds.", "a": "anh-bang-ke-01.png", "t": 1},
-  {"n": "Danh sách: Biết bạn ở miền Nam khi", "x": "", "c": "Say your state and add one more.", "a": "anh-bang-danh-sach-01.png", "t": 1},
-  {"n": "Chọn số: Món kèm gà rán không bao giờ ăn", "x": "", "c": "Say the number, then say your state.", "g": ["Which side would you never eat?", ["Mac and cheese", "Mashed potatoes", "Coleslaw", "Potato salad", "Turnip greens", "Baked beans", "Corn on the cob", "Pickled beets", "Fried okra"], "each side dish in a small bowl on a checkered cloth"]},
-  {"n": "Thẻ chữ: Thị trấn trùng tên người", "x": "", "c": "Is there one with your name?", "a": "anh-bang-the-01.png", "t": 1},
-  { n: "Đố biển số: L8 4 WRK", x: "Spotted on a Monday morning. Can you read it?\n\nWhat would yours say?", c: "Answer: Late for work.", l: 1, a: 'anh-bien-so-04-l84wrk.png' },
-  { n: 'Vòi nước hay bubbler', x: 'Water fountain or bubbler?\n\nWhat state are you in?', c: 'Bubbler is a real answer in Wisconsin and Rhode Island.', a: 'anh-bang-05-bubbler.png' },
-  { n: "Video: Bạn gọi là gì? Phần 2", x: "Skillet or frying pan? Remote or clicker?\n\nSix more words your state fights about.", c: "What do your grandparents call the remote?", v: 'bang-6-what-do-you-call-it-2.mp4' },
-  { n: 'Hot dog có ketchup không', x: 'Ketchup on a hot dog: yes or no?\n\nWhat state are you in?', c: 'Chicago is typing.', a: 'anh-bang-06-hot-dog.png' }
-],
-[ // Thứ Ba 29/12
-  {"n": "Kể tên: Người nổi tiếng của bang", "x": "", "c": "Singers, athletes, actors, astronauts. Who is yours?", "a": "anh-bang-ke-02.png", "t": 1},
-  {"n": "Danh sách: Biết bạn ở Trung Tây khi", "x": "", "c": "Say your state and add one more.", "a": "anh-bang-danh-sach-02.png", "t": 1},
-  {"n":"Chọn số: Casserole bỏ qua","x":"","c":"And which one would you go back for twice?","g":["Which casserole do you skip?",["Green bean","Tuna noodle","Sweet potato","Squash","Tater tot","Chicken and rice","Broccoli cheese","Hash brown","King Ranch"],"each casserole in its own baking dish with one scoop taken out, church potluck table"]},
-  {"n": "Chọn số: Món vùng miền muốn thử trước", "x": "", "c": "And which one is already from your state?", "g": ["Which one would you try first?", ["Scrapple", "Crawfish boil", "Lobster roll", "Tater tot hotdish", "Green chile stew", "Deep-dish pizza", "Poke bowl", "Cheese curds", "Shrimp and grits"], "each regional American dish served simply on a wooden table"]},
-  { n: "Đố biển số: GR8 2 C U", x: "Friendliest plate on the highway. What does it say?", c: "Answer: Great to see you.", l: 1, a: 'anh-bien-so-05-gr82cu.png' },
-  { n: 'Video: Bạn đọc thế nào?', x: 'Say these six words out loud.\n\nWhat state gave you that accent?', c: 'Which one did somebody last correct you on?', v: 'bang-3-how-do-you-say-it.mp4' },
-  {"n": "Thẻ chữ: Từ chỉ bang bạn dùng", "x": "", "c": "Guess the state under somebody else's word.", "a": "anh-bang-the-02.png", "t": 1},
-  { n: 'Barbecue heo hay bò', x: 'Barbecue: pork or beef?\n\nWhat state are you in?', c: 'And what goes on it: vinegar, mustard, tomato or nothing?', a: 'anh-bang-07-barbecue.png' }
-],
-[ // Thứ Tư 30/12
-  {"n": "Kể tên: Quán chỉ bang bạn biết", "x": "", "c": "And what do you order there?", "a": "anh-bang-ke-03.png", "t": 1},
-  {"n": "Danh sách: Biết bạn ở New England khi", "x": "", "c": "Say your state and add one more.", "a": "anh-bang-danh-sach-03.png", "t": 1},
-  {"n":"Chọn số: Bánh mì kẹp gọi món nào","x":"","c":"Number and state. Defend it.","g":["Which sandwich are you ordering?",["BLT","Po'boy","Cheesesteak","Lobster roll","Reuben","Cuban","Fried bologna","Pimento cheese","Pulled pork"],"each sandwich cut in half on butcher paper on a diner counter"]},
-  {"n": "Thẻ chữ: Tả bang bằng ba từ", "x": "", "c": "Guess somebody else's before you post yours.", "a": "anh-bang-the-03.png", "t": 1},
-  { n: "Đố biển số: EZ4U2SAY", x: "This one takes a second. Can you read it out loud?", c: "Answer: Easy for you to say.", l: 1, a: 'anh-bien-so-06-ez4u2say.png' },
-  { n: 'Casserole hay hotdish', x: 'Casserole or hotdish?\n\nWhat state are you in?', c: 'Minnesota, this is your moment.', a: 'anh-bang-08-hotdish.png' },
-  { n: "Video: Bang nào hơn? Phần 2", x: "Florida or California? Maryland or Oregon?\n\nSix rounds. Defend your state.", c: "Which state got robbed?", v: 'bang-7-which-state-does-it-better-2.mp4' },
-  { n: 'Ăn pizza thế nào', x: 'Pizza: fold it, or fork and knife?\n\nWhat state are you in?', c: 'New York and Chicago may both speak, one at a time.', a: 'anh-bang-09-pizza.png' }
-],
 [ // Thứ Năm 31/12
   {"n": "Kể tên: Bang bạn hơn Texas ở đâu", "x": "", "c": "Texas, you may answer for yourselves.", "a": "anh-bang-ke-04.png", "t": 1},
   {"n": "Danh sách: Biết bạn ở miền Tây khi", "x": "", "c": "Say your state and add one more.", "a": "anh-bang-danh-sach-04.png", "t": 1},
-  {"n":"Chọn số: Món ngày đầu năm","x":"","c":"Number, state, and who taught you that.","g":["What must be on the table on New Year's Day?",["Black-eyed peas","Collard greens","Cornbread","Pork and sauerkraut","Ham","Cabbage","Tamales","Pozole","Lentils"],"each dish in a home serving bowl on a wooden table"]},
-  {"n": "Chọn số: Đồ ăn vặt không bao giờ đụng tới", "x": "", "c": "Number and state. No judging.", "g": ["Which snack would you never touch?", ["Pickled eggs", "Pork rinds", "Sardines", "Deviled ham", "Head cheese", "Blue cheese", "Black licorice", "Boiled peanuts", "Cottage cheese"], "each snack in a small dish or plate on a party table"]},
-  { n: "Đố biển số: B4 MIDNT", x: "Last plate of the year. Can you read it?\n\nWhat would yours say for 2027?", c: "Answer: Before midnight.", l: 1, a: 'anh-bien-so-07-b4midnt.png' },
-  { n: 'Video: Bang nào hơn?', x: 'Texas or Tennessee? Georgia or South Carolina?\n\nSix rounds. Defend your state.', c: 'Which matchup did I get wrong?', v: 'bang-4-which-state-does-it-better.mp4' },
+  {"n": "Chọn số: Món ngày đầu năm", "x": "", "c": "Number, state, and who taught you that.", "g": ["What must be on the table on New Year's Day?", ["Black-eyed peas", "Collard greens", "Cornbread", "Pork and sauerkraut", "Ham", "Cabbage", "Tamales", "Pozole", "Lentils"], "each dish in a home serving bowl on a wooden table"]},
   {"n": "Thẻ chữ: Bang có tên hay nhất", "x": "", "c": "And which one did you misspell in school?", "a": "anh-bang-the-04.png", "t": 1},
-  { n: 'Giao thừa ở nhà hay ra ngoài', x: "New Year's Eve: stay home or go out?\n\nWhat state are you in?", c: 'And do you make it to midnight?', a: 'anh-bang-10-new-year.png' }
+  {"n": "Chọn số: Đồ ăn vặt không bao giờ đụng tới", "x": "", "c": "Number and state. No judging.", "g": ["Which snack would you never touch?", ["Pickled eggs", "Pork rinds", "Sardines", "Deviled ham", "Head cheese", "Blue cheese", "Black licorice", "Boiled peanuts", "Cottage cheese"], "each snack in a small dish or plate on a party table"]}
+],
+[ // Thứ Sáu 1/1
+  {"n": "Thẻ chữ: Con sông trong bang", "x": "", "c": "Guess the state under somebody else's river.", "a": "anh-bang-the-05.png", "t": 1},
+  {"n": "Danh sách: Biết bạn ở Texas khi", "x": "", "c": "Texans, add number ten.", "a": "anh-bang-danh-sach-05.png", "t": 1},
+  {"n": "Chọn số: Topping pizza không bao giờ ăn", "x": "", "c": "Number and state.", "g": ["Which topping would you never eat?", ["Anchovies", "Pineapple", "Black olives", "Mushrooms", "Green peppers", "Ham", "Spinach", "Jalapeños", "Onions"], "each topping on its own slice of pizza on a wooden board"]},
+  {"n": "Kể tên: Con đường ai cũng tránh", "x": "", "c": "And what time of day is the worst?", "a": "anh-bang-ke-05.png", "t": 1},
+  {"n": "Chọn số: Đồ uống không bao giờ uống", "x": "", "c": "Number and state.", "g": ["Which one would you never drink?", ["Buttermilk", "Sweet tea", "Root beer", "Prune juice", "Black coffee", "Tomato juice", "Eggnog", "Pickle juice", "Cream soda"], "each drink in a clear glass with no label"]}
+],
+[ // Thứ Bảy 2/1
+  {"n": "Thẻ chữ: Thành phố trùng tên ban nhạc", "x": "", "c": "No Googling.", "a": "anh-bang-the-06.png", "t": 1},
+  {"n": "Danh sách: Biết bạn ở Florida khi", "x": "", "c": "Florida, add number ten.", "a": "anh-bang-danh-sach-06.png", "t": 1},
+  {"n": "Chọn số: Pie không bao giờ ăn", "x": "", "c": "Number and state.", "g": ["Which pie would you never eat?", ["Rhubarb", "Mincemeat", "Key lime", "Shoofly", "Sweet potato", "Pecan", "Raisin", "Chess", "Gooseberry"], "one slice of each pie on a small plate on a diner counter"]},
+  {"n": "Kể tên: Món bang bạn làm ngon nhất", "x": "", "c": "Say the state and the food.", "a": "anh-bang-ke-06.png", "t": 1},
+  {"n": "Chọn số: Hải sản không bao giờ ăn", "x": "", "c": "Number and state.", "g": ["Which one would you never eat?", ["Catfish", "Pickled herring", "Smoked salmon", "Crawfish", "Oysters", "Eel", "Sardines", "Clams", "Crab"], "each seafood dish served simply on a plate"]}
+],
+[ // Chủ nhật 3/1
+  {"n": "Thẻ chữ: Bang không có chữ A", "x": "", "c": "There are more than you think.", "a": "anh-bang-the-07.png", "t": 1},
+  {"n": "Danh sách: Biết bạn ở Pennsylvania khi", "x": "", "c": "Which side of the state are you on?", "a": "anh-bang-danh-sach-07.png", "t": 1},
+  {"n": "Chọn số: Thứ không bao giờ cho lên hot dog", "x": "", "c": "Chicago, we are looking at you.", "g": ["Never on a hot dog. Which one?", ["Ketchup", "Mustard", "Relish", "Sauerkraut", "Chili", "Coleslaw", "Mayo", "Raw onion", "Cheese sauce"], "one hot dog with each topping in a paper tray"]},
+  {"n": "Kể tên: Cửa hàng chỉ bang bạn có", "x": "", "c": "Is it still open?", "a": "anh-bang-ke-07.png", "t": 1},
+  {"n": "Chọn số: Khoai tây kiểu nào", "x": "", "c": "Only one. Number and state.", "g": ["Only one potato can stay. Which one?", ["French fries", "Tater tots", "Hash browns", "Mashed", "Baked", "Potato chips", "Potato salad", "Scalloped", "Potato skins"], "each potato dish in a small bowl or plate"]}
+],
+[ // Thứ Hai 4/1
+  {"n": "Thẻ chữ: Pecan đọc thế nào", "x": "", "c": "And what state taught you that?", "a": "anh-bang-the-08.png", "t": 1},
+  {"n": "Danh sách: Biết bạn ở Michigan khi", "x": "", "c": "Point to your town.", "a": "anh-bang-danh-sach-08.png", "t": 1},
+  {"n": "Chọn số: Món barbecue gọi đầu tiên", "x": "", "c": "Number and state.", "g": ["Which one are you ordering first?", ["Brisket", "Pulled pork", "Ribs", "Smoked sausage", "Burnt ends", "Smoked turkey", "Tri-tip", "Pork steak", "Smoked chicken"], "each barbecue meat on butcher paper"]},
+  {"n": "Kể tên: Tháng tệ nhất trong bang", "x": "", "c": "Say the state too.", "a": "anh-bang-ke-08.png", "t": 1},
+  {"n": "Chọn số: Dừng xe ở đâu", "x": "", "c": "Number and state.", "g": ["Road trip. Where are you pulling over?", ["Giant ball of twine", "Roadside diner", "Fruit stand", "Cave tour", "Lighthouse", "Drive-in theater", "Scenic overlook", "Covered bridge", "Antique barn"], "each American roadside stop as a bright travel photo, all signs blank"]}
+],
+[ // Thứ Ba 5/1
+  {"n": "Thẻ chữ: Gọi ông bà là gì", "x": "", "c": "Mamaw, Nana, Meemaw, Oma? Say your state.", "a": "anh-bang-the-09.png", "t": 1},
+  {"n": "Danh sách: Biết bạn ở California khi", "x": "", "c": "North or south?", "a": "anh-bang-danh-sach-09.png", "t": 1},
+  {"n": "Chọn số: Món sáng không bao giờ ăn", "x": "", "c": "Number and state.", "g": ["Which breakfast would you never eat?", ["Scrapple", "Grits", "Corned beef hash", "Oatmeal", "Livermush", "Biscuits and gravy", "Cold cereal", "Fried bologna", "Cottage cheese"], "each breakfast food on a diner plate"]},
+  {"n": "Kể tên: Thị trấn nhỏ đáng ghé", "x": "", "c": "What do you order there?", "a": "anh-bang-ke-09.png", "t": 1},
+  {"n": "Chọn số: Kem vị nào không ăn", "x": "", "c": "Number and state.", "g": ["Which flavor would you never order?", ["Butter pecan", "Rum raisin", "Black licorice", "Mint chip", "Coffee", "Pistachio", "Maple walnut", "Bubble gum", "Lemon"], "one scoop of each ice cream flavor in a glass dish"]}
+],
+[ // Thứ Tư 6/1
+  {"n": "Thẻ chữ: Linh vật trường đại học", "x": "", "c": "Reply with the school if you know it.", "a": "anh-bang-the-10.png", "t": 1},
+  {"n": "Danh sách: Biết bạn ở Ohio khi", "x": "", "c": "O-H?", "a": "anh-bang-danh-sach-10.png", "t": 1},
+  {"n": "Chọn số: Bánh mì nào thắng", "x": "", "c": "Number and state.", "g": ["Which bread wins?", ["Cornbread", "Sourdough", "Biscuits", "Bagel", "Rye", "Fry bread", "Texas toast", "Hushpuppies", "Banana bread"], "each bread freshly baked on a floured table"]},
+  {"n": "Kể tên: Mùi của quê nhà", "x": "", "c": "Paper mill, orange blossom, cut hay?", "a": "anh-bang-ke-10.png", "t": 1},
+  {"n": "Chọn số: Đồ chua không bao giờ ăn", "x": "", "c": "Number and state.", "g": ["Which one stays in the jar?", ["Pickled eggs", "Dill pickles", "Pickled beets", "Sauerkraut", "Chow-chow", "Pickled okra", "Pig feet", "Pickled onions", "Watermelon rind"], "each pickled food in a clear glass jar with no label"]}
 ]
 ];

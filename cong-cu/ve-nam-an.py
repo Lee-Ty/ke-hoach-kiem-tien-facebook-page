@@ -3,7 +3,7 @@
 from PIL import Image,ImageDraw,ImageFont
 import numpy as np,os,re,sys
 F='/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf';W,H,S=1080,1350,2
-D=[(1967,'#F2B632','#1b1412',[1961,1967,1976,1987]),(1974,'#9CCBE0','#101418',[1947,1914,1974,1971]),(1982,'#E9A6A0','#1b1214',[1982,1932,1962,1928]),(1959,'#9BC9A4','#101a14',[1969,1956,1989,1959])]
+D=[(1967,'#F2B632','#1b1412',[1961,1967,1976,1987]),(1974,'#9CCBE0','#101418',[1947,1914,1974,1971]),(1982,'#E9A6A0','#1b1214',[1982,1932,1962,1928]),(1959,'#9BC9A4','#101a14',[1969,1956,1989,1959]),(1963,'#F0A35E','#1b1412',[1968,1983,1963,1953]),(1978,'#B9A6DC','#16121c',[1973,1978,1976,1918])]
 K=['#E0A100','#C2272D','#1F57B5','#1E7B3C']
 def ve(i,mode=0):
     y,bg,ink,opt=D[i];w,h=W*S,H*S
@@ -25,4 +25,4 @@ def ve(i,mode=0):
         d.text((x,1220*S),str(o),font=g(66),fill=ink,anchor='mm')
     return im.resize((W,H),Image.LANCZOS)
 if __name__=='__main__':
-    for i in range(4): ve(i,int(os.environ.get('MODE','1'))).save(f'anh-nam-an-0{i+1}.png',optimize=True)
+    for i in map(int,sys.argv[1:] or range(len(D))): ve(i,int(os.environ.get('MODE','1'))).save(f'anh-nam-an-0{i+1}.png',optimize=True)

@@ -1,15 +1,17 @@
 # Kế hoạch kiếm tiền Facebook page
 
-Lịch đăng bài 25/12 đến 31/12/2026 cho hai page tiếng Anh, hướng tới người xem ở Mỹ:
+Lịch đăng bài 31/12/2026 đến 6/1/2027 cho hai page tiếng Anh, hướng tới người xem ở Mỹ:
 
-- **Daily Brain Math**: hoài niệm Mỹ thập niên 50 đến 80, 10 bài mỗi ngày.
-- **Your State Says**: cách nói và món ăn của từng bang, 8 bài mỗi ngày.
+- **Daily Brain Math**: hoài niệm Mỹ thập niên 50 đến 80, 7 ảnh mỗi ngày.
+- **Your State Says**: cách nói và món ăn của từng bang, 5 ảnh mỗi ngày.
+
+Mọi bài là ảnh và đều đăng chéo vào nhóm, không có bài chỉ đăng trên tường page. Lịch tuần trước (25/12 đến 31/12) nằm ở nhánh `main`.
 
 ## Trong repo có gì
 
 - `lich/index.html`: trang lịch, mở bằng trình duyệt.
 - `lich/bai-dang.js`, `lich/bai-dang-2.js`: bài viết, prompt ảnh Muse, khung giờ và nhóm của từng page.
-- `lich/*.png`, `lich/*.mp4`: ảnh và video làm sẵn.
+- `lich/*.png`, `lich/*.mp4`: ảnh làm sẵn. Các video là của tuần trước, lịch này không dùng.
 - `lich/nhac.txt`: danh sách bài theo giờ. `lich/nhac-dang-bai.ics`: file nhắc giờ cho ứng dụng Lịch.
 - `cong-cu/`: các script tạo ảnh năm ẩn, câu đố "ai lấy", bảng chữ "kể tên", ảnh dạng danh sách, thẻ chữ, danh sách nhắc và file lịch.
 
