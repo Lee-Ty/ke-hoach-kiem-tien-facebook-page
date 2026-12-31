@@ -13,6 +13,7 @@ const S={
 'anh-ke-ten-09':[['Name a famous',118],['COWBOY',240],['not named',118],['John Wayne',160],['Anyone?',190]],
 'anh-ke-ten-10':[['Name a famous',118],['BARBARA',220],['not named',118],['Streisand or Walters',112],['Hmm?',200]],
 'anh-ke-ten-11':[['Name a',118],['TV DAD',260],['not named',118],['Archie or Ward',150],['Well?',200]],
+'anh-bang-ke-11':[['Name one thing',118],['YOUR STATE',184],['should leave',130],['in 2026.',170],['Go ahead.',170]],
 'anh-bang-ke-05':[['Name a',118],['ROAD',300],['in your state',130],['everybody avoids.',124],['Honk.',190]],
 'anh-bang-ke-06':[['Name one',118],['FOOD',300],['your state does better',94],['than anywhere else.',104],['Prove it.',180]],
 'anh-bang-ke-07':[['Name a',118],['STORE',270],['people only have',118],['in your state.',130],['Miss it?',190]],

@@ -20,19 +20,19 @@ const BAI2 = [
   {"n": "Danh sách: Biết bạn ở miền Tây khi", "x": "", "c": "Say your state and add one more.", "a": "anh-bang-danh-sach-04.png", "t": 1},
   {"n": "Chọn số: Món ngày đầu năm", "x": "", "c": "Number, state, and who taught you that.", "g": ["What must be on the table on New Year's Day?", ["Black-eyed peas", "Collard greens", "Cornbread", "Pork and sauerkraut", "Ham", "Cabbage", "Tamales", "Pozole", "Lentils"], "each dish in a home serving bowl on a wooden table"]},
   {"n": "Thẻ chữ: Bang có tên hay nhất", "x": "", "c": "And which one did you misspell in school?", "a": "anh-bang-the-04.png", "t": 1},
-  {"n": "Chọn số: Đồ ăn vặt không bao giờ đụng tới", "x": "", "c": "Number and state. No judging.", "g": ["Which snack would you never touch?", ["Pickled eggs", "Pork rinds", "Sardines", "Deviled ham", "Head cheese", "Blue cheese", "Black licorice", "Boiled peanuts", "Cottage cheese"], "each snack in a small dish or plate on a party table"]}
+  {"n": "Giao thừa: Bang bạn thả gì lúc nửa đêm", "x": "", "c": "Idaho drops a potato. Mount Olive, North Carolina drops a pickle. Your turn.", "a": "anh-bang-the-11.png", "t": 1}
 ],
 [ // Thứ Sáu 1/1
-  {"n": "Thẻ chữ: Con sông trong bang", "x": "", "c": "Guess the state under somebody else's river.", "a": "anh-bang-the-05.png", "t": 1},
-  {"n": "Danh sách: Biết bạn ở Texas khi", "x": "", "c": "Texans, add number ten.", "a": "anh-bang-danh-sach-05.png", "t": 1},
-  {"n": "Chọn số: Topping pizza không bao giờ ăn", "x": "", "c": "Number and state.", "g": ["Which topping would you never eat?", ["Anchovies", "Pineapple", "Black olives", "Mushrooms", "Green peppers", "Ham", "Spinach", "Jalapeños", "Onions"], "each topping on its own slice of pizza on a wooden board"]},
-  {"n": "Kể tên: Con đường ai cũng tránh", "x": "", "c": "And what time of day is the worst?", "a": "anh-bang-ke-05.png", "t": 1},
-  {"n": "Chọn số: Đồ uống không bao giờ uống", "x": "", "c": "Number and state.", "g": ["Which one would you never drink?", ["Buttermilk", "Sweet tea", "Root beer", "Prune juice", "Black coffee", "Tomato juice", "Eggnog", "Pickle juice", "Cream soda"], "each drink in a clear glass with no label"]}
+  {"n": "Năm mới: Món may mắn của bang", "x": "", "c": "Black-eyed peas, sauerkraut, cabbage, tamales? Say your state.", "a": "anh-bang-the-12.png", "t": 1},
+  {"n": "Năm mới ở từng bang", "x": "", "c": "What did we get wrong? Add your state.", "a": "anh-bang-danh-sach-11.png", "t": 1},
+  {"n": "Chọn số: Món tiệc giao thừa không đụng tới", "x": "", "c": "Number and state. No judging.", "g": ["Which New Year's Eve snack would you never touch?", ["Pickled eggs", "Pork rinds", "Sardines", "Deviled ham", "Head cheese", "Blue cheese", "Black licorice", "Shrimp cocktail", "Deviled eggs"], "each snack in a small dish on a New Year's Eve party table with a little confetti"]},
+  {"n": "Năm mới: Điều nên bỏ lại năm 2026", "x": "", "c": "Potholes count. Keep it friendly.", "a": "anh-bang-ke-11.png", "t": 1},
+  {"n": "Chọn số: Bữa sáng ngày mùng 1", "x": "", "c": "Number and state.", "g": ["What's for breakfast on New Year's Day?", ["Pancakes", "Biscuits and gravy", "Leftover pizza", "Cinnamon rolls", "Cold ham", "Hash browns", "Menudo", "Just coffee", "Nothing until noon"], "each breakfast on a simple plate or table in bright morning light"]}
 ],
 [ // Thứ Bảy 2/1
-  {"n": "Thẻ chữ: Thành phố trùng tên ban nhạc", "x": "", "c": "No Googling.", "a": "anh-bang-the-06.png", "t": 1},
-  {"n": "Danh sách: Biết bạn ở Florida khi", "x": "", "c": "Florida, add number ten.", "a": "anh-bang-danh-sach-06.png", "t": 1},
-  {"n": "Chọn số: Pie không bao giờ ăn", "x": "", "c": "Number and state.", "g": ["Which pie would you never eat?", ["Rhubarb", "Mincemeat", "Key lime", "Shoofly", "Sweet potato", "Pecan", "Raisin", "Chess", "Gooseberry"], "one slice of each pie on a small plate on a diner counter"]},
+  {"n": "Năm mới: Chúc mừng năm mới giọng quê bạn", "x": "", "c": "Spell it the way it sounds. We'll guess the state.", "a": "anh-bang-the-13.png", "t": 1},
+  {"n": "Biết tháng Giêng ở Trung Tây khi", "x": "", "c": "Say your state and today's temperature.", "a": "anh-bang-danh-sach-12.png", "t": 1},
+  {"n": "Chọn số: Đồ ăn thừa sau lễ không bao giờ ăn", "x": "", "c": "Number and state.", "g": ["Which holiday leftover would you never eat?", ["Cold ham", "Turkey gravy", "Fruitcake", "Cranberry sauce", "Stuffing", "Green bean casserole", "Eggnog", "Sweet potatoes", "Oyster dressing"], "each leftover in a small covered dish or bowl on a kitchen counter"]},
   {"n": "Kể tên: Món bang bạn làm ngon nhất", "x": "", "c": "Say the state and the food.", "a": "anh-bang-ke-06.png", "t": 1},
   {"n": "Chọn số: Hải sản không bao giờ ăn", "x": "", "c": "Number and state.", "g": ["Which one would you never eat?", ["Catfish", "Pickled herring", "Smoked salmon", "Crawfish", "Oysters", "Eel", "Sardines", "Clams", "Crab"], "each seafood dish served simply on a plate"]}
 ],

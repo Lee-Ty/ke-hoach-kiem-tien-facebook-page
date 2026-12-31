@@ -1,0 +1,296 @@
+[
+ {
+  "page": "BAI",
+  "n": "Tìm vật lạc thời: Thi đánh vần 1953",
+  "x": "Everyone at this 1953 spelling bee is dressed right. So what's wrong with the picture?\n\n(AI image, made for the game.)",
+  "c": "Answer: the flat-screen television on the wall.",
+  "s": [
+   1953,
+   "a school auditorium during a spelling bee, a nervous girl in a plaid dress at a microphone on a wooden stage, other students in a row of chairs, a teacher holding cards, parents in hats in the audience, velvet curtains.",
+   "a large modern flat-screen television mounted on the wall beside the stage, its screen dark"
+  ]
+ },
+ {
+  "page": "BAI",
+  "n": "Ai lấy: Đồng hồ đêm giao thừa",
+  "x": "Midnight never came at this 1974 New Year's party. Somebody took the clock.\n\nOnly one of them matches on every detail. Who is it?",
+  "c": "Answer: C. Red carnation, white belt, striped sleeves and white shoes.",
+  "l": 1,
+  "o": [
+   "WHO TOOK THE CLOCK?",
+   "a New Year's Eve party in a wood-paneled ballroom in 1974, streamers, balloons, a punch bowl, dancing guests looking the other way",
+   "a round wall clock showing five minutes to midnight",
+   "a mustard yellow turtleneck and brown plaid trousers",
+   [
+    [
+     "a red carnation on the chest",
+     "no flower on the chest",
+     "hoa đỏ trên ngực"
+    ],
+    [
+     "a wide white belt",
+     "a thin brown belt",
+     "thắt lưng trắng"
+    ],
+    [
+     "two brown stripes around each sleeve",
+     "plain sleeves with no stripes",
+     "sọc tay áo"
+    ],
+    [
+     "white shoes",
+     "brown shoes",
+     "giày trắng"
+    ]
+   ],
+   2
+  ]
+ },
+ {
+  "page": "BAI",
+  "n": "Danh sách: Bếp thập niên 70",
+  "x": "Things in every '70s kitchen.\n\nWhat did we leave out?",
+  "c": "What color was your refrigerator?",
+  "a": "anh-danh-sach-05.png",
+  "t": 1
+ },
+ {
+  "page": "BAI",
+  "n": "Kể tên: Bob",
+  "x": "Name a famous Bob not named Hope or Dylan.",
+  "c": "TV, music, sports and cartoons all count.",
+  "a": "anh-ke-ten-06.png",
+  "t": 1
+ },
+ {
+  "page": "BAI",
+  "n": "Chọn số: Bánh mì trong hộp cơm",
+  "x": "Which sandwich was in your lunch box?\n\nJust the number.",
+  "c": "And what did you trade it for?",
+  "g": [
+   "Which one was in your lunch box?",
+   [
+    "Bologna",
+    "Peanut butter and jelly",
+    "Egg salad",
+    "Tuna",
+    "Liverwurst",
+    "Grilled cheese",
+    "Ham and cheese",
+    "Banana and mayo",
+    "Meatloaf"
+   ],
+   "each sandwich on wax paper on a worn 1960s school cafeteria table"
+  ]
+ },
+ {
+  "page": "BAI",
+  "n": "Tìm vật lạc thời: Bếp gia đình 1958",
+  "x": "One thing in this 1958 kitchen doesn't belong. Can you find it?\n\n(AI image, made for the game.)",
+  "c": "Answer: the robot vacuum under the table.",
+  "s": [
+   1958,
+   "a busy family kitchen, a mother in an apron at a rounded white stove, a father with a newspaper, three children at a chrome table, a percolator, a wall phone with a rotary dial, a checkered floor.",
+   "a round robot vacuum cleaner on the floor beside the table leg"
+  ]
+ },
+ {
+  "page": "BAI",
+  "n": "Thẻ chữ: Bài hát có con số",
+  "x": "Name a song with a number in it. You can't say 867-5309.",
+  "c": "No Googling.",
+  "a": "anh-the-14.png",
+  "t": 1
+ },
+ {
+  "page": "BAI",
+  "n": "Tìm vật lạc thời: Lớp học 1954",
+  "x": "Back to class, 1954. Can you find what doesn't belong?\n\n(AI image, made for the game.)",
+  "c": "Answer: the digital projector under the ceiling.",
+  "s": [
+   1954,
+   "a crowded classroom, students in neat sweaters at wooden desks with inkwells, a teacher in a long skirt pointing at a clean chalkboard, a globe, a wall clock, tall windows.",
+   "a modern white digital projector mounted under the ceiling"
+  ]
+ },
+ {
+  "page": "BAI",
+  "n": "Năm nào đang ẩn trong hình",
+  "x": "What year do you see?\n\nNo zooming in.",
+  "c": "Answer: D, 1959. Squint, or hold the phone at arm's length.",
+  "l": 1,
+  "a": "anh-nam-an-04.png"
+ },
+ {
+  "page": "BAI",
+  "n": "Danh sách: Xe thập niên 70",
+  "x": "You rode in a '70s car if...\n\nWhat car was it?",
+  "c": "And who called shotgun?",
+  "a": "anh-danh-sach-06.png",
+  "t": 1
+ },
+ {
+  "page": "BAI",
+  "n": "Kể tên: Jack",
+  "x": "Name a famous Jack not named Benny or Nicholson.",
+  "c": "Nursery rhymes count.",
+  "a": "anh-ke-ten-07.png",
+  "t": 1
+ },
+ {
+  "page": "BAI",
+  "n": "Chọn số: Đồ bếp khó dùng nhất",
+  "x": "Which kitchen gadget did you fight with?\n\nJust the number.",
+  "c": "Do you still own it?",
+  "g": [
+   "Which one did you fight with?",
+   [
+    "Can opener",
+    "Hand mixer",
+    "Meat grinder",
+    "Pressure cooker",
+    "Ice cube tray",
+    "Percolator",
+    "Egg beater",
+    "Potato masher",
+    "Waffle iron"
+   ],
+   "each vintage kitchen tool from the 1950s or 1960s on a checkered tablecloth"
+  ]
+ },
+ {
+  "page": "BAI",
+  "n": "Tìm vật lạc thời: Sân bowling 1960",
+  "x": "League night, 1960. What doesn't belong?\n\n(AI image, made for the game.)",
+  "c": "Answer: the smartwatch on the bowler's wrist.",
+  "s": [
+   1960,
+   "a crowded bowling alley, men in bowling shirts and women in full skirts, wooden lanes, a ball return, paper score sheets, bottles on a small table, people cheering.",
+   "a square black smartwatch with a lit screen on the wrist of a bowler holding a ball"
+  ]
+ },
+ {
+  "page": "BAI2",
+  "n": "Chọn số: Đồ ăn vặt không bao giờ đụng tới",
+  "x": "",
+  "c": "Number and state. No judging.",
+  "g": [
+   "Which snack would you never touch?",
+   [
+    "Pickled eggs",
+    "Pork rinds",
+    "Sardines",
+    "Deviled ham",
+    "Head cheese",
+    "Blue cheese",
+    "Black licorice",
+    "Boiled peanuts",
+    "Cottage cheese"
+   ],
+   "each snack in a small dish or plate on a party table"
+  ]
+ },
+ {
+  "page": "BAI2",
+  "n": "Thẻ chữ: Con sông trong bang",
+  "x": "",
+  "c": "Guess the state under somebody else's river.",
+  "a": "anh-bang-the-05.png",
+  "t": 1
+ },
+ {
+  "page": "BAI2",
+  "n": "Danh sách: Biết bạn ở Texas khi",
+  "x": "",
+  "c": "Texans, add number ten.",
+  "a": "anh-bang-danh-sach-05.png",
+  "t": 1
+ },
+ {
+  "page": "BAI2",
+  "n": "Chọn số: Topping pizza không bao giờ ăn",
+  "x": "",
+  "c": "Number and state.",
+  "g": [
+   "Which topping would you never eat?",
+   [
+    "Anchovies",
+    "Pineapple",
+    "Black olives",
+    "Mushrooms",
+    "Green peppers",
+    "Ham",
+    "Spinach",
+    "Jalapeños",
+    "Onions"
+   ],
+   "each topping on its own slice of pizza on a wooden board"
+  ]
+ },
+ {
+  "page": "BAI2",
+  "n": "Kể tên: Con đường ai cũng tránh",
+  "x": "",
+  "c": "And what time of day is the worst?",
+  "a": "anh-bang-ke-05.png",
+  "t": 1
+ },
+ {
+  "page": "BAI2",
+  "n": "Chọn số: Đồ uống không bao giờ uống",
+  "x": "",
+  "c": "Number and state.",
+  "g": [
+   "Which one would you never drink?",
+   [
+    "Buttermilk",
+    "Sweet tea",
+    "Root beer",
+    "Prune juice",
+    "Black coffee",
+    "Tomato juice",
+    "Eggnog",
+    "Pickle juice",
+    "Cream soda"
+   ],
+   "each drink in a clear glass with no label"
+  ]
+ },
+ {
+  "page": "BAI2",
+  "n": "Thẻ chữ: Thành phố trùng tên ban nhạc",
+  "x": "",
+  "c": "No Googling.",
+  "a": "anh-bang-the-06.png",
+  "t": 1
+ },
+ {
+  "page": "BAI2",
+  "n": "Danh sách: Biết bạn ở Florida khi",
+  "x": "",
+  "c": "Florida, add number ten.",
+  "a": "anh-bang-danh-sach-06.png",
+  "t": 1
+ },
+ {
+  "page": "BAI2",
+  "n": "Chọn số: Pie không bao giờ ăn",
+  "x": "",
+  "c": "Number and state.",
+  "g": [
+   "Which pie would you never eat?",
+   [
+    "Rhubarb",
+    "Mincemeat",
+    "Key lime",
+    "Shoofly",
+    "Sweet potato",
+    "Pecan",
+    "Raisin",
+    "Chess",
+    "Gooseberry"
+   ],
+   "one slice of each pie on a small plate on a diner counter"
+  ]
+ }
+]
