@@ -292,5 +292,97 @@
    ],
    "one slice of each pie on a small plate on a diner counter"
   ]
+ },
+ {
+  "page": "BAI",
+  "n": "Chọn số: Đón năm mới kiểu gì",
+  "x": "How did your family ring in the New Year?\n\nPick your number.",
+  "c": "Did the neighbors join in?",
+  "g": [
+   "How did you ring in the New Year?",
+   [
+    "Pots and pans",
+    "Tin horns",
+    "Confetti",
+    "Sparklers",
+    "TV countdown",
+    "Card games",
+    "Dancing",
+    "Church bells",
+    "Asleep by ten"
+   ],
+   "each picture a 1960s American home scene on New Year's Eve, lamplight"
+  ]
+ },
+ {
+  "page": "BAI",
+  "n": "Chọn số: Việc ghét nhất sau lễ",
+  "x": "The holidays are over. Which one did you hate most?\n\nJust the number.",
+  "c": "And who got stuck doing it?",
+  "g": [
+   "Which one did you hate most?",
+   [
+    "Taking down the tree",
+    "Thank-you notes",
+    "Going back to school",
+    "Untangling lights",
+    "Shoveling snow",
+    "Sweeping pine needles",
+    "Returning gifts",
+    "Leftover ham",
+    "The cold bus stop"
+   ],
+   "each picture a 1960s American scene in the first week of January, no people"
+  ]
+ },
+ {
+  "page": "BAI",
+  "n": "Thẻ chữ: Ban nhạc trùng tên món ăn",
+  "x": "Name a band that's also a food. You can't say Bread.",
+  "c": "Desserts count.",
+  "a": "anh-the-15.png",
+  "t": 1
+ },
+ {
+  "page": "BAI2",
+  "n": "Chọn số: Món tiệc giao thừa không đụng tới",
+  "x": "",
+  "c": "Number and state. No judging.",
+  "g": [
+   "Which New Year's Eve snack would you never touch?",
+   [
+    "Pickled eggs",
+    "Pork rinds",
+    "Sardines",
+    "Deviled ham",
+    "Head cheese",
+    "Blue cheese",
+    "Black licorice",
+    "Shrimp cocktail",
+    "Deviled eggs"
+   ],
+   "each snack in a small dish on a New Year's Eve party table with a little confetti"
+  ]
+ },
+ {
+  "page": "BAI2",
+  "n": "Chọn số: Bữa sáng ngày mùng 1",
+  "x": "",
+  "c": "Number and state.",
+  "g": [
+   "What's for breakfast on New Year's Day?",
+   [
+    "Pancakes",
+    "Biscuits and gravy",
+    "Leftover pizza",
+    "Cinnamon rolls",
+    "Cold ham",
+    "Hash browns",
+    "Menudo",
+    "Just coffee",
+    "Nothing until noon"
+   ],
+   "each breakfast on a simple plate or table in bright morning light"
+  ]
  }
 ]
