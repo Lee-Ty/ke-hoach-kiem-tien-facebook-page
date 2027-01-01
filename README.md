@@ -2,8 +2,8 @@
 
 Lịch đăng bài 31/12/2026 đến 6/1/2027 cho hai page tiếng Anh, hướng tới người xem ở Mỹ:
 
-- **Daily Brain Math**: hoài niệm Mỹ thập niên 50 đến 80, 7 ảnh mỗi ngày.
-- **Your State Says**: cách nói và món ăn của từng bang, 5 ảnh mỗi ngày.
+- **Daily Brain Math**: hoài niệm Mỹ thập niên 50 đến 80, 12 ảnh mỗi ngày trong ba ngày Tết (1 đến 3/1), sau đó 7 ảnh.
+- **Your State Says**: cách nói và món ăn của từng bang, 10 ảnh mỗi ngày trong ba ngày Tết, sau đó 5 ảnh.
 
 Mọi bài là ảnh và đều đăng chéo vào nhóm, không có bài chỉ đăng trên tường page. Lịch tuần trước (25/12 đến 31/12) nằm ở nhánh `main`.
 

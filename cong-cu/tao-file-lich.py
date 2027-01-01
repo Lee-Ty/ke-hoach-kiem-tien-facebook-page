@@ -13,7 +13,8 @@ for l in open('nhac.txt',encoding='utf8'):
     s=D.datetime(y,m,d,h,tzinfo=tz)-D.timedelta(minutes=10)
     if s<now+D.timedelta(minutes=2): continue
     parts=[re.sub(r' \[.*?\]','',p.strip()) for p in l.split('|')]
-    parts=[f'{h:02d}:00 '+parts[1]]+parts[2:]
+    if 'không có bài' in l: continue
+    parts=parts[1:]
     f=lambda t:t.astimezone(D.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
     L+=['BEGIN:VEVENT',f'UID:dang-{y}{m:02d}{d:02d}-{h}@lich-dang-bai','DTSTAMP:'+f(now),'DTSTART:'+f(s),'DTEND:'+f(s+D.timedelta(minutes=10)),
      'SUMMARY:'+esc('Đăng bài '+'. '.join(parts)),'DESCRIPTION:'+esc('Mở lịch: https://claude.ai/artifact/S1VMNSiWMTDWg1uAyKUw9n'),
