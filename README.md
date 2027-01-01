@@ -14,6 +14,7 @@ Mọi bài là ảnh và đều đăng chéo vào nhóm, không có bài chỉ �
 - `lich/*.png`, `lich/*.mp4`: ảnh làm sẵn. Các video là của tuần trước, lịch này không dùng.
 - `lich/nhac.txt`: danh sách bài theo giờ. `lich/nhac-dang-bai.ics`: file nhắc giờ cho ứng dụng Lịch.
 - `lich/du-tru.json`: các bài để dành, bị bài năm mới thay chỗ.
+- `.claude/skills/bai-hoi-keo-binh-luan/`: skill viết câu hỏi kéo bình luận, kèm số liệu các mẫu đã thắng và câu hỏi viết sẵn.
 - `cong-cu/`: các script tạo ảnh năm ẩn, câu đố "ai lấy", bảng chữ "kể tên", ảnh dạng danh sách, thẻ chữ, danh sách nhắc và file lịch.
 
 ## Chạy script
